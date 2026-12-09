@@ -24,7 +24,7 @@ struct NightDetailView: View {
 
     private func content(_ night: SleepSession) -> some View {
         ScrollView {
-            LazyVStack(alignment: .leading, spacing: 16) {
+            LazyVStack(alignment: .leading, spacing: 12) {
                 header(night)
                 ScoreCard(night: night)
                 CategorySummaryGrid(night: night, filter: $filter)
@@ -36,6 +36,7 @@ struct NightDetailView: View {
             }
             .padding()
         }
+        .accessibilityIdentifier("night-report")
         .navigationTitle(Format.nightTitle(night))
         .navigationBarTitleDisplayMode(.inline)
         .toolbar {

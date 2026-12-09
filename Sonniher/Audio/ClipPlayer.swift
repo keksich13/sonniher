@@ -1,5 +1,11 @@
 import AVFoundation
 
+/// Playback position, published 10 times a second. Kept apart from `ClipPlayer` so only the scrub bar redraws.
+@MainActor
+final class PlaybackProgress: ObservableObject {
+    @Published var currentTime: TimeInterval = 0
+}
+
 /// Plays event clips, one at a time or as a queue ("play all").
 @MainActor
 final class ClipPlayer: NSObject, ObservableObject {
@@ -10,8 +16,8 @@ final class ClipPlayer: NSObject, ObservableObject {
 
     @Published private(set) var currentID: UUID?
     @Published private(set) var isPlaying = false
-    @Published private(set) var currentTime: TimeInterval = 0
     @Published private(set) var duration: TimeInterval = 0
+    let progress = PlaybackProgress()
     @Published private(set) var queueCount = 0
 
     private var player: AVAudioPlayer?
@@ -52,7 +58,7 @@ final class ClipPlayer: NSObject, ObservableObject {
     func seek(to time: TimeInterval) {
         guard let player else { return }
         player.currentTime = min(max(0, time), player.duration)
-        currentTime = player.currentTime
+        progress.currentTime = player.currentTime
     }
 
     func skip() {
@@ -65,7 +71,7 @@ final class ClipPlayer: NSObject, ObservableObject {
         upNext = []
         currentID = nil
         isPlaying = false
-        currentTime = 0
+        progress.currentTime = 0
         duration = 0
         stopTimer()
     }
@@ -82,7 +88,7 @@ final class ClipPlayer: NSObject, ObservableObject {
             player = newPlayer
             currentID = item.id
             duration = newPlayer.duration
-            currentTime = 0
+            progress.currentTime = 0
             isPlaying = true
             startTimer()
         } catch {
@@ -109,7 +115,7 @@ final class ClipPlayer: NSObject, ObservableObject {
         timer = Timer.scheduledTimer(withTimeInterval: 0.1, repeats: true) { [weak self] _ in
             MainActor.assumeIsolated {
                 guard let self, let player = self.player else { return }
-                self.currentTime = player.currentTime
+                self.progress.currentTime = player.currentTime
             }
         }
     }

@@ -27,6 +27,7 @@ struct HistoryView: View {
                                     NavigationLink(value: night.id) {
                                         NightSummaryRow(session: night)
                                     }
+                                    .accessibilityIdentifier("night-row")
                                     .listRowBackground(Theme.card)
                                     .swipeActions {
                                         if !night.isActive {

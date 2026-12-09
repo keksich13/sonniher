@@ -150,3 +150,20 @@ final class SessionModelTests: XCTestCase {
         XCTAssertEqual(EventsCSV.escape("Cough, sneeze"), "\"Cough, sneeze\"")
     }
 }
+
+final class AppBundleTests: XCTestCase {
+    /// App Store Connect rejects uploads that use UserDefaults without a privacy manifest.
+    func testPrivacyManifestIsBundled() throws {
+        let url = try XCTUnwrap(Bundle.main.url(forResource: "PrivacyInfo", withExtension: "xcprivacy"))
+        let data = try Data(contentsOf: url)
+        let plist = try XCTUnwrap(PropertyListSerialization.propertyList(from: data, format: nil) as? [String: Any])
+        XCTAssertEqual(plist["NSPrivacyTracking"] as? Bool, false)
+    }
+
+    func testInfoPlistHasMicrophoneAndBackgroundAudio() {
+        let info = Bundle.main.infoDictionary ?? [:]
+        XCTAssertNotNil(info["NSMicrophoneUsageDescription"])
+        XCTAssertEqual(info["UIBackgroundModes"] as? [String], ["audio"])
+        XCTAssertEqual(info["ITSAppUsesNonExemptEncryption"] as? Bool, false)
+    }
+}

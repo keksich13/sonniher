@@ -10,9 +10,10 @@ struct EventListSection: View {
     @State private var favoritesOnly = false
     @State private var oldestFirst = true
 
+    /// A Group (not a stack) so the rows become children of the screen's LazyVStack and load lazily.
     var body: some View {
         let events = visibleEvents
-        VStack(alignment: .leading, spacing: 10) {
+        Group {
             HStack {
                 Text(filter.map { "\($0.title) (\(events.count))" } ?? "All sounds (\(events.count))")
                     .font(.headline)
@@ -192,33 +193,47 @@ struct EventRow: View {
     }
 }
 
-/// Scrub bar for the clip that's playing. The marker shows where the detected sound starts after the pre-roll.
+/// Scrub bar for the clip that's playing. Shows where the detected sound starts after the pre-roll.
 struct PlaybackScrubber: View {
     let leadIn: TimeInterval
     @EnvironmentObject private var player: ClipPlayer
 
     var body: some View {
+        ScrubberBar(progress: player.progress, duration: player.duration, queueCount: player.queueCount,
+                    leadIn: leadIn, seek: { player.seek(to: $0) }, skip: { player.skip() })
+    }
+}
+
+private struct ScrubberBar: View {
+    @ObservedObject var progress: PlaybackProgress
+    let duration: TimeInterval
+    let queueCount: Int
+    let leadIn: TimeInterval
+    let seek: @MainActor (TimeInterval) -> Void
+    let skip: @MainActor () -> Void
+
+    var body: some View {
         VStack(spacing: 4) {
             Slider(
-                value: Binding(get: { player.currentTime }, set: { player.seek(to: $0) }),
-                in: 0...max(player.duration, 0.1)
+                value: Binding(get: { progress.currentTime }, set: { seek($0) }),
+                in: 0...max(duration, 0.1)
             )
             HStack {
-                Text(Format.mmss(player.currentTime))
+                Text(Format.mmss(progress.currentTime))
                 Spacer()
                 if leadIn > 0.5 {
                     Text("Sound starts at \(Format.mmss(leadIn))")
                 }
                 Spacer()
-                if player.queueCount > 0 {
+                if queueCount > 0 {
                     Button {
-                        player.skip()
+                        skip()
                     } label: {
-                        Label("Next (\(player.queueCount))", systemImage: "forward.fill")
+                        Label("Next (\(queueCount))", systemImage: "forward.fill")
                     }
                     .buttonStyle(.borderless)
                 }
-                Text(Format.mmss(player.duration))
+                Text(Format.mmss(duration))
             }
             .font(.caption2.monospacedDigit())
             .foregroundStyle(.secondary)

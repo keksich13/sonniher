@@ -23,10 +23,12 @@ final class ScreenshotTests: XCTestCase {
         pause()
         snap("03-nights")
 
-        let firstNight = app.cells.firstMatch
-        if firstNight.waitForExistence(timeout: 10) {
+        let firstNight = app.descendants(matching: .any).matching(identifier: "night-row").firstMatch
+        XCTAssertTrue(firstNight.waitForExistence(timeout: 10))
+        if firstNight.exists {
             firstNight.tap()
-            pause(2)
+            XCTAssertTrue(report(in: app).waitForExistence(timeout: 10))
+            pause()
             snap("04-report")
             app.swipeUp()
             pause()
@@ -46,6 +48,7 @@ final class ScreenshotTests: XCTestCase {
             app.swipeUp()
             pause()
             snap("08-notes")
+            app.navigationBars.buttons.firstMatch.tap()
         }
 
         app.tabBars.buttons["Trends"].tap()
@@ -71,8 +74,13 @@ final class ScreenshotTests: XCTestCase {
         snap("12-recording")
 
         stop.press(forDuration: 1.6)
-        pause(2.5)
+        XCTAssertTrue(report(in: app).waitForExistence(timeout: 10), "Morning report should open after stopping")
+        pause()
         snap("13-morning-report")
+    }
+
+    private func report(in app: XCUIApplication) -> XCUIElement {
+        app.descendants(matching: .any).matching(identifier: "night-report").firstMatch
     }
 
     private func pause(_ seconds: TimeInterval = 1) {

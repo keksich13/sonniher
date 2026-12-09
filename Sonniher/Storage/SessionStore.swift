@@ -57,10 +57,10 @@ final class SessionStore: ObservableObject {
         return folder
     }
 
+    /// Where the event's clip is stored. Cheap (no disk access), so views can call it while redrawing.
     func clipURL(for event: SoundEvent, in sessionID: UUID) -> URL? {
         guard let name = event.clipFileName else { return nil }
-        let url = directory(for: sessionID).appendingPathComponent(name)
-        return fileManager.fileExists(atPath: url.path) ? url : nil
+        return directory(for: sessionID).appendingPathComponent(name)
     }
 
     func storageBytes() -> Int64 {

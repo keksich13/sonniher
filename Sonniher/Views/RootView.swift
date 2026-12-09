@@ -32,8 +32,17 @@ struct RootView: View {
                     .tabItem { Label("Settings", systemImage: "gearshape.fill") }
                     .tag(Tab.settings)
             }
-            .fullScreenCover(isPresented: Binding(get: { recorder.isRecording }, set: { _ in }), onDismiss: showReport) {
+            .fullScreenCover(isPresented: Binding(get: { recorder.isRecording }, set: { _ in })) {
                 RecordingView()
+            }
+            .onChange(of: recorder.finishedSessionID) { _, id in
+                guard let id else { return }
+                // Let the recording screen finish sliding away before the report slides up.
+                Task {
+                    try? await Task.sleep(nanoseconds: 700_000_000)
+                    recorder.finishedSessionID = nil
+                    report = ReportItem(id: id)
+                }
             }
             .sheet(item: $report) { item in
                 NavigationStack {
@@ -58,9 +67,4 @@ struct RootView: View {
         }
     }
 
-    private func showReport() {
-        guard let id = recorder.finishedSessionID else { return }
-        recorder.finishedSessionID = nil
-        report = ReportItem(id: id)
-    }
 }

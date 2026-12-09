@@ -171,10 +171,16 @@ struct NightSummaryRow: View {
                     ForEach(SoundCategory.allCases) { category in
                         let count = session.count(of: category)
                         if count > 0 {
-                            Label("\(count)", systemImage: category.systemImage)
-                                .font(.caption2.weight(.semibold))
-                                .foregroundStyle(category.color)
-                                .accessibilityLabel("\(count) \(category.title)")
+                            HStack(spacing: 3) {
+                                Image(systemName: category.systemImage)
+                                Text("\(count)")
+                                    .monospacedDigit()
+                            }
+                            .font(.caption2.weight(.semibold))
+                            .foregroundStyle(category.color)
+                            .fixedSize()
+                            .accessibilityElement(children: .ignore)
+                            .accessibilityLabel("\(count) \(category.title)")
                         }
                     }
                     if session.events.isEmpty && !session.isActive {
