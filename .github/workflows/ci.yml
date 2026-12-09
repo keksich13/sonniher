@@ -91,6 +91,11 @@ jobs:
         run: |
           ls screenshots/*.png > /dev/null 2>&1 || { echo "No screenshots to publish"; exit 0; }
           mkdir publish
+          # Start from the screenshots already published, so the README never loses an image
+          # when a run makes only some of them.
+          if git clone -q --depth 1 --branch ci-screenshots "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" previous; then
+            cp previous/en-*.png previous/ru-*.png publish/ 2>/dev/null || true
+          fi
           cp screenshots/*.png publish/
           if [ -d screenshots/diagnostics ]; then
             # What XCTest kept from failing tests: element trees and real screen images, not the tiny event images.
