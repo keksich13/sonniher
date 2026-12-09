@@ -45,3 +45,47 @@ jobs:
         with:
           name: xcodebuild-log
           path: xcodebuild.log
+
+  screenshots:
+    runs-on: macos-26
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install XcodeGen
+        run: brew install xcodegen
+
+      - name: Generate project
+        run: xcodegen generate
+
+      - name: Take screenshots
+        run: |
+          UDID=$(ci/pick-simulator.sh)
+          status=0
+          xcodebuild test \
+            -project Sonniher.xcodeproj \
+            -scheme SonniherScreenshots \
+            -destination "id=$UDID" \
+            -resultBundlePath ScreenshotResults.xcresult \
+            CODE_SIGNING_ALLOWED=NO > ui.log 2>&1 || status=$?
+          grep -E "error:|Test Case .*(passed|failed)|Executed|\*\* (BUILD|TEST)" ui.log | head -200 || true
+          mkdir -p screenshots
+          xcrun xcresulttool export attachments --path ScreenshotResults.xcresult --output-path screenshots || true
+          python3 ci/rename-attachments.py screenshots || true
+          ls -la screenshots
+          exit $status
+
+      - name: Upload screenshots
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: screenshots
+          path: screenshots
+          if-no-files-found: ignore
+
+      - name: Upload log
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-test-log
+          path: ui.log

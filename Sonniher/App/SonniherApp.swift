@@ -9,7 +9,12 @@ struct SonniherApp: App {
 
     init() {
         let settings = SettingsStore()
+        #if DEBUG
+        let store = DemoData.isEnabled ? DemoData.makeStore() : SessionStore()
+        if DemoData.isEnabled { UserDefaults.standard.set(true, forKey: "sonniher.onboarded") }
+        #else
         let store = SessionStore()
+        #endif
         _settings = StateObject(wrappedValue: settings)
         _store = StateObject(wrappedValue: store)
         _recorder = StateObject(wrappedValue: NightRecorder(store: store, settings: settings))

@@ -102,7 +102,12 @@ final class NightRecorder: ObservableObject {
     }
 
     func stop() {
-        guard let pipeline else { return }
+        guard let pipeline else {
+            #if DEBUG
+            if session != nil { finalize() }
+            #endif
+            return
+        }
         self.pipeline = nil
         retryTask?.cancel()
         retryTask = nil
@@ -111,6 +116,18 @@ final class NightRecorder: ObservableObject {
             self?.finalize()
         }
     }
+
+    #if DEBUG
+    /// Shows the recording screen with a sample night (screenshots and UI tests only).
+    func showDemoRecording() {
+        guard session == nil else { return }
+        let night = DemoData.makeActiveNight()
+        session = night
+        lastEvent = night.events.last
+        status = .listening
+        meter.level = 7
+    }
+    #endif
 
     private func finalize() {
         guard var night = session else { return }

@@ -51,7 +51,26 @@ targets:
       base:
         PRODUCT_BUNDLE_IDENTIFIER: com.sonniher.app.tests
         GENERATE_INFOPLIST_FILE: YES
+  SonniherUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: SonniherUITests
+    dependencies:
+      - target: Sonniher
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.sonniher.app.uitests
+        GENERATE_INFOPLIST_FILE: YES
 schemes:
+  SonniherScreenshots:
+    build:
+      targets:
+        Sonniher: all
+        SonniherUITests: [test]
+    test:
+      targets:
+        - SonniherUITests
   Sonniher:
     build:
       targets:

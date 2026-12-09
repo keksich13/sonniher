@@ -100,7 +100,8 @@ final class AudioPipeline: NSObject {
         self.origin = origin
         self.settings = settings
         self.detector = EventDetector(config: EventDetector.Config(sensitivity: settings.sensitivity))
-        self.ring = PCMRingBuffer(capacity: settings.preRollSeconds + 2.5)
+        // Pre-roll, plus one classifier window, plus slack for analysis latency.
+        self.ring = PCMRingBuffer(capacity: settings.preRollSeconds + 4)
         super.init()
     }
 
@@ -115,6 +116,7 @@ final class AudioPipeline: NSObject {
 
         let analyzer = SNAudioStreamAnalyzer(format: format)
         let request = try SNClassifySoundRequest(classifierIdentifier: .version1)
+        Self.configureWindow(of: request, preferredSeconds: 1.5)
         request.overlapFactor = overlapFactor
         try analyzer.add(request, withObserver: self)
 
@@ -178,6 +180,24 @@ final class AudioPipeline: NSObject {
             self.reportStats()
         }
         onMain(completion)
+    }
+
+    /// Short windows react quickly to a single cough or word; the built-in classifier allows a range of sizes.
+    private static func configureWindow(of request: SNClassifySoundRequest, preferredSeconds: Double) {
+        let constraint = request.windowDurationConstraint
+        switch constraint.type {
+        case .enumerated:
+            let options = constraint.enumeratedDurations.map(\.timeValue)
+            if let best = options.min(by: { abs($0.seconds - preferredSeconds) < abs($1.seconds - preferredSeconds) }) {
+                request.windowDuration = best
+            }
+        case .range:
+            let range = constraint.durationRange
+            let seconds = min(max(preferredSeconds, range.start.seconds), range.end.seconds)
+            request.windowDuration = CMTime(seconds: seconds, preferredTimescale: 48_000)
+        @unknown default:
+            break
+        }
     }
 
     // MARK: - Processing (queue)

@@ -52,6 +52,9 @@ struct RootView: View {
         }
         .task {
             store.applyAutoDelete(olderThanDays: settingsStore.settings.autoDeleteDays)
+            #if DEBUG
+            if DemoData.showsRecording { recorder.showDemoRecording() }
+            #endif
         }
     }
 

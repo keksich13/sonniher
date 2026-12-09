@@ -72,7 +72,7 @@ final class EventDetector {
         noiseFloor.update(level: level, dt: duration)
         let above = noiseFloor.levelAboveFloor(level)
         recentLevels.append((time, above))
-        recentLevels.removeAll { time - $0.time > 3 }
+        recentLevels.removeAll { time - $0.time > 6 }
 
         var outputs: [Output] = []
         if var event = active {
