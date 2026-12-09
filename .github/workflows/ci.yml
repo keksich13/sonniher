@@ -37,7 +37,7 @@ jobs:
             -destination "id=$UDID" \
             -derivedDataPath build/DerivedData \
             CODE_SIGNING_ALLOWED=NO > xcodebuild.log 2>&1 || status=$?
-          grep -E "error:|warning: |Test Case .*(passed|failed|skipped)|Test skipped|Executed|Synthesized|was labeled|Mapped classes|Clip size|\*\* (BUILD|TEST)" xcodebuild.log | grep -v "appintentsmetadataprocessor" | head -400 || true
+          grep -E "error:|warning: |Test Case .*(passed|failed|skipped)|Test skipped|Executed|Synthesized|was labeled|Mapped classes|Clip size|Processed 10 minutes|\*\* (BUILD|TEST)" xcodebuild.log | grep -v "appintentsmetadataprocessor" | head -400 || true
           exit $status
 
       - name: Check translations

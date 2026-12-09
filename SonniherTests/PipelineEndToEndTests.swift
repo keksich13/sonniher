@@ -7,6 +7,8 @@ import XCTest
 @MainActor
 final class PipelineEndToEndTests: XCTestCase {
     private static var cachedSpeech: [Float]?
+    /// The pipeline only holds its delegate weakly.
+    private var retained: [PipelineOutput] = []
 
     // MARK: - Tests
 
@@ -171,25 +173,106 @@ final class PipelineEndToEndTests: XCTestCase {
         XCTAssertEqual(highOutput.events.map(\.category), [.talking], "High sensitivity should hear quiet talking: \(describe(highOutput.events))")
     }
 
+    func testListeningResumesOnTheSameClockAfterAPause() async throws {
+        let speech = try await speechSamples()
+        let (pipeline, output, folder) = try makePipeline()
+        feed(TestAudio.roomTone(seconds: 10), to: pipeline)
+        pipeline.pause() // as during a phone call
+        try pipeline.startOffline(format: TestAudio.format)
+        var afterCall = TestAudio.roomTone(seconds: 4 + TestAudio.seconds(speech) + 8, seed: 9)
+        TestAudio.mix(speech, into: &afterCall, at: 4)
+        feed(afterCall, to: pipeline)
+        await finish(pipeline)
+
+        XCTAssertEqual(output.events.map(\.category), [.talking], describe(output.events))
+        let event = try XCTUnwrap(output.events.first)
+        XCTAssertEqual(event.start.timeIntervalSince(TestAudio.origin), 14, accuracy: 1, "Times continue after the pause")
+        XCTAssertNotNil(event.clipFileName)
+        XCTAssertEqual(try clipFiles(in: folder).count, 1)
+        XCTAssertEqual(try XCTUnwrap(output.stats).listeningSeconds, 10 + TestAudio.seconds(afterCall), accuracy: 0.3)
+    }
+
+    /// Ten minutes of a quiet room with a few words every two minutes: separate events, one timeline bin per minute,
+    /// and how much faster than real time the whole chain runs.
+    func testTenMinutesWithTalkingEveryTwoMinutes() async throws {
+        let speech = try await speechSamples()
+        let rate = Int(TestAudio.sampleRate)
+        let total = 10 * 60 * rate
+        let talkingStarts = [60, 180, 300, 420, 540].map { $0 * rate }
+        var noise = NoiseSource(seed: 3)
+        let (pipeline, output, folder) = try makePipeline()
+
+        var processing: CFTimeInterval = 0
+        var position = 0
+        while position < total {
+            let count = min(4096, total - position)
+            let buffer = try XCTUnwrap(AVAudioPCMBuffer(pcmFormat: TestAudio.format, frameCapacity: AVAudioFrameCount(count)))
+            buffer.frameLength = AVAudioFrameCount(count)
+            let channel = try XCTUnwrap(buffer.floatChannelData?[0])
+            let talking = talkingStarts.last { $0 < position + count }
+            for index in 0..<count {
+                let sample = position + index
+                var value = noise.next() * 0.0017
+                if let start = talking, sample >= start, sample - start < speech.count {
+                    value += speech[sample - start]
+                }
+                channel[index] = value
+            }
+            let before = CFAbsoluteTimeGetCurrent()
+            pipeline.ingest(buffer)
+            processing += CFAbsoluteTimeGetCurrent() - before
+            position += count
+        }
+        await finish(pipeline)
+        print(String(format: "Processed 10 minutes of audio in %.1f s of processing (%.0fx real time, Debug build in the simulator)",
+                     processing, 600 / processing))
+
+        XCTAssertEqual(output.events.count, 5, describe(output.events))
+        XCTAssertEqual(Set(output.events.map(\.category)), [.talking])
+        let starts = output.events.map { $0.start.timeIntervalSince(TestAudio.origin) }
+        for (found, expected) in zip(starts, [60.0, 180, 300, 420, 540]) {
+            XCTAssertEqual(found, expected, accuracy: 1)
+        }
+        XCTAssertEqual(try clipFiles(in: folder).count, 5)
+        XCTAssertEqual(output.bins.count, 10)
+        XCTAssertEqual(output.bins.map(\.dominantCategory), [nil, .talking, nil, .talking, nil, .talking, nil, .talking, nil, .talking])
+        let stats = try XCTUnwrap(output.stats)
+        XCTAssertEqual(stats.listeningSeconds, 600, accuracy: 0.5)
+        XCTAssertEqual(stats.categorySeconds.keys.sorted(), ["talking"])
+    }
+
     // MARK: - Running the pipeline
 
-    private func run(_ samples: [Float], settings: DetectionSettings = TestAudio.settings()) async throws -> (PipelineOutput, URL) {
+    private func makePipeline(settings: DetectionSettings = TestAudio.settings()) throws -> (AudioPipeline, PipelineOutput, URL) {
         let folder = FileManager.default.temporaryDirectory
             .appendingPathComponent("PipelineTests-\(UUID().uuidString)", isDirectory: true)
         try FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
         addTeardownBlock { try? FileManager.default.removeItem(at: folder) }
-
         let pipeline = AudioPipeline(directory: folder, origin: TestAudio.origin, settings: settings)
         let output = PipelineOutput()
         pipeline.delegate = output
+        retained.append(output)
         try pipeline.startOffline(format: TestAudio.format)
+        return (pipeline, output, folder)
+    }
+
+    private func feed(_ samples: [Float], to pipeline: AudioPipeline) {
         for buffer in TestAudio.buffers(samples) {
             pipeline.ingest(buffer)
         }
+    }
+
+    private func finish(_ pipeline: AudioPipeline) async {
         pipeline.finishOfflineInput()
         await withCheckedContinuation { (continuation: CheckedContinuation<Void, Never>) in
             pipeline.stop { continuation.resume() }
         }
+    }
+
+    private func run(_ samples: [Float], settings: DetectionSettings = TestAudio.settings()) async throws -> (PipelineOutput, URL) {
+        let (pipeline, output, folder) = try makePipeline(settings: settings)
+        feed(samples, to: pipeline)
+        await finish(pipeline)
         return (output, folder)
     }
 
@@ -329,14 +412,8 @@ enum TestAudio {
 
     /// A quiet bedroom: white noise at about -60 dBFS.
     static func roomTone(seconds: Double, seed: UInt64 = 42) -> [Float] {
-        var state = seed
-        return (0..<Int(seconds * sampleRate)).map { _ in
-            state ^= state << 13
-            state ^= state >> 7
-            state ^= state << 17
-            let uniform = Float(state % 1_000_000) / 500_000 - 1
-            return uniform * 0.0017
-        }
+        var noise = NoiseSource(seed: seed)
+        return (0..<Int(seconds * sampleRate)).map { _ in noise.next() * 0.0017 }
     }
 
     /// Three knocks on a door: short decaying bursts a quarter second apart.
@@ -431,5 +508,21 @@ enum TestAudio {
             if status != .haveData { break }
         }
         return output
+    }
+}
+
+/// Repeatable white noise between -1 and 1.
+struct NoiseSource {
+    private var state: UInt64
+
+    init(seed: UInt64) {
+        state = seed
+    }
+
+    mutating func next() -> Float {
+        state ^= state << 13
+        state ^= state >> 7
+        state ^= state << 17
+        return Float(state % 1_000_000) / 500_000 - 1
     }
 }
