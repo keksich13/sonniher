@@ -10,9 +10,9 @@ struct TrendsView: View {
         var id: String { rawValue }
         var title: String {
             switch self {
-            case .week: return "7 nights"
-            case .month: return "30 nights"
-            case .all: return "All"
+            case .week: return String(localized: "7 nights", comment: "Trends range")
+            case .month: return String(localized: "30 nights", comment: "Trends range")
+            case .all: return String(localized: "All", comment: "Trends range: all nights")
             }
         }
         var limit: Int? {
@@ -75,14 +75,14 @@ struct TrendsView: View {
             HStack(alignment: .top) {
                 stat(value: "\(Int(TrendStats.averageScore(nights).rounded()))", label: "Snore Score")
                 stat(value: Format.minutes(TrendStats.averageSeconds(nights, of: .snoring)), label: "Snoring")
-                stat(value: String(format: "%.1f", TrendStats.averageCount(nights, of: .talking)), label: "Sleep talk")
+                stat(value: Format.decimal(TrendStats.averageCount(nights, of: .talking)), label: "Sleep talk")
                 stat(value: "\(nights.count)", label: "Nights")
             }
         }
         .card()
     }
 
-    private func stat(value: String, label: String) -> some View {
+    private func stat(value: String, label: LocalizedStringKey) -> some View {
         VStack(alignment: .leading, spacing: 2) {
             Text(value)
                 .font(.title3.weight(.bold).monospacedDigit())
@@ -163,7 +163,7 @@ struct TrendsView: View {
                         VStack(alignment: .leading, spacing: 2) {
                             Text(impact.factor.title)
                                 .font(.subheadline.weight(.semibold))
-                            Text("\(impact.nightsWith) night\(impact.nightsWith == 1 ? "" : "s") · \(Int(impact.averageWith.rounded())) vs \(Int(impact.averageWithout.rounded()))")
+                            Text(verbatim: Self.impactLine(impact))
                                 .font(.caption)
                                 .foregroundStyle(.secondary)
                         }
@@ -183,13 +183,23 @@ struct TrendsView: View {
     private func differenceBadge(_ difference: Double) -> some View {
         let rounded = Int(difference.rounded())
         let color: Color = rounded > 0 ? .orange : (rounded < 0 ? .green : .secondary)
-        let text = rounded == 0 ? "No change" : (rounded > 0 ? "+\(rounded)" : "\(rounded)")
+        let text = rounded == 0 ? String(localized: "No change", comment: "Factor made no difference to the Snore Score") : (rounded > 0 ? "+\(rounded)" : "\(rounded)")
         return Text(text)
             .font(.subheadline.weight(.bold).monospacedDigit())
             .foregroundStyle(color)
             .padding(.horizontal, 10)
             .padding(.vertical, 4)
             .background(Capsule().fill(color.opacity(0.15)))
-            .accessibilityLabel(rounded == 0 ? "No change" : "\(abs(rounded)) points \(rounded > 0 ? "higher" : "lower")")
+            .accessibilityLabel(
+                rounded == 0 ? Text("No change") : (rounded > 0 ? Text("\(abs(rounded)) points higher") : Text("\(abs(rounded)) points lower"))
+            )
+    }
+
+    /// "3 nights · 42 vs 30": how many nights had the tag, then the average score with and without it.
+    static func impactLine(_ impact: FactorImpact) -> String {
+        let nights = String(localized: "\(impact.nightsWith) nights", comment: "Number of nights")
+        let comparison = String(localized: "\(Int(impact.averageWith.rounded())) vs \(Int(impact.averageWithout.rounded()))",
+                                comment: "Average Snore Score with a factor vs without it")
+        return "\(nights) · \(comparison)"
     }
 }

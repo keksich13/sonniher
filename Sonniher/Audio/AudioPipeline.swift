@@ -43,7 +43,7 @@ enum PipelineError: LocalizedError {
 
     var errorDescription: String? {
         switch self {
-        case .noMicrophone: return "No microphone input is available."
+        case .noMicrophone: return String(localized: "No microphone input is available.")
         }
     }
 }
@@ -114,24 +114,7 @@ final class AudioPipeline: NSObject {
         let format = input.outputFormat(forBus: 0)
         guard format.sampleRate > 0, format.channelCount > 0 else { throw PipelineError.noMicrophone }
 
-        let analyzer = SNAudioStreamAnalyzer(format: format)
-        let request = try SNClassifySoundRequest(classifierIdentifier: .version1)
-        Self.configureWindow(of: request, preferredSeconds: 1.5)
-        request.overlapFactor = overlapFactor
-        try analyzer.add(request, withObserver: self)
-
-        let wallClockOffset = Date().timeIntervalSince(origin)
-        queue.sync {
-            let previousEnd = self.currentTime
-            self.analyzer = analyzer
-            self.currentRequest = request
-            self.format = format
-            self.sampleRate = format.sampleRate
-            self.framePosition = 0
-            self.runOffset = max(wallClockOffset, previousEnd)
-            self.ring.removeAll()
-            self.isListening = true
-        }
+        try beginRun(format: format, clockOffset: Date().timeIntervalSince(origin))
 
         input.installTap(onBus: 0, bufferSize: 4096, format: format) { [weak self] buffer, _ in
             guard let self, let copy = buffer.deepCopy() else { return }
@@ -151,6 +134,47 @@ final class AudioPipeline: NSObject {
         }
         self.engine = engine
         isRunning = true
+    }
+
+    /// Starts listening to audio passed to `ingest(_:)` instead of the microphone, on the recording's own clock.
+    /// Used by the end-to-end tests to run real audio through the same detection, clips and timeline.
+    func startOffline(format: AVAudioFormat) throws {
+        try beginRun(format: format, clockOffset: 0)
+        isRunning = true
+    }
+
+    /// Feeds audio after `startOffline(format:)`, as if the microphone had just delivered it, and waits until
+    /// it and the classifier results it produced have been handled (so results line up with the audio like live).
+    func ingest(_ buffer: AVAudioPCMBuffer) {
+        guard let copy = buffer.deepCopy() else { return }
+        queue.sync { self.process(copy) }
+        queue.sync {}
+    }
+
+    /// Waits until all audio passed to `ingest(_:)` has been classified and handled. No audio can follow.
+    func finishOfflineInput() {
+        queue.sync { self.analyzer?.completeAnalysis() }
+        queue.sync {}
+    }
+
+    private func beginRun(format: AVAudioFormat, clockOffset: TimeInterval) throws {
+        let analyzer = SNAudioStreamAnalyzer(format: format)
+        let request = try SNClassifySoundRequest(classifierIdentifier: .version1)
+        Self.configureWindow(of: request, preferredSeconds: 1.5)
+        request.overlapFactor = overlapFactor
+        try analyzer.add(request, withObserver: self)
+
+        queue.sync {
+            let previousEnd = self.currentTime
+            self.analyzer = analyzer
+            self.currentRequest = request
+            self.format = format
+            self.sampleRate = format.sampleRate
+            self.framePosition = 0
+            self.runOffset = max(clockOffset, previousEnd)
+            self.ring.removeAll()
+            self.isListening = true
+        }
     }
 
     /// Stops listening, for example during a phone call. Any open event is closed. Call `start()` to resume.

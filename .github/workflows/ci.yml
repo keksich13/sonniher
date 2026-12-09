@@ -35,9 +35,16 @@ jobs:
             -project Sonniher.xcodeproj \
             -scheme Sonniher \
             -destination "id=$UDID" \
+            -derivedDataPath build/DerivedData \
             CODE_SIGNING_ALLOWED=NO > xcodebuild.log 2>&1 || status=$?
-          grep -E "error:|warning: |Test Case .*(passed|failed)|Executed|\*\* (BUILD|TEST)" xcodebuild.log | grep -v "appintentsmetadataprocessor" | head -400 || true
+          grep -E "error:|warning: |Test Case .*(passed|failed|skipped)|Test skipped|Executed|Synthesized|was labeled|Mapped classes|\*\* (BUILD|TEST)" xcodebuild.log | grep -v "appintentsmetadataprocessor" | head -400 || true
           exit $status
+
+      - name: Check translations
+        if: success() || failure()
+        run: |
+          python3 ci/check-localization.py build/DerivedData \
+            Sonniher/Resources/Localizable.xcstrings Sonniher/Resources/SoundNames.xcstrings
 
       - name: Upload log
         if: failure()
@@ -46,9 +53,9 @@ jobs:
           name: xcodebuild-log
           path: xcodebuild.log
 
-  screenshots:
+  ui-tests:
     runs-on: macos-26
-    timeout-minutes: 45
+    timeout-minutes: 60
     permissions:
       contents: write
     steps:
@@ -60,7 +67,7 @@ jobs:
       - name: Generate project
         run: xcodegen generate
 
-      - name: Take screenshots
+      - name: UI tests and screenshots (English and Russian)
         run: |
           UDID=$(ci/pick-simulator.sh)
           status=0
@@ -70,7 +77,7 @@ jobs:
             -destination "id=$UDID" \
             -resultBundlePath ScreenshotResults.xcresult \
             CODE_SIGNING_ALLOWED=NO > ui.log 2>&1 || status=$?
-          grep -E "error:|Test Case .*(passed|failed)|Executed|\*\* (BUILD|TEST)" ui.log | head -200 || true
+          grep -E "error:|Test Case .*(passed|failed|skipped)|Test skipped|Executed|\*\* (BUILD|TEST)" ui.log | head -300 || true
           mkdir -p screenshots
           xcrun xcresulttool export attachments --path ScreenshotResults.xcresult --output-path screenshots || true
           python3 ci/rename-attachments.py screenshots || true

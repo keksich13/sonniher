@@ -15,7 +15,7 @@ struct EventListSection: View {
         let events = visibleEvents
         Group {
             HStack {
-                Text(filter.map { "\($0.title) (\(events.count))" } ?? "All sounds (\(events.count))")
+                headerTitle(count: events.count)
                     .font(.headline)
                 Spacer()
                 Menu {
@@ -43,10 +43,11 @@ struct EventListSection: View {
                         .font(.subheadline.weight(.semibold))
                 }
                 .buttonStyle(.bordered)
+                .accessibilityIdentifier("play-all")
             }
 
             if events.isEmpty {
-                Text(night.events.isEmpty ? "No sounds yet." : "No sounds match this filter.")
+                (night.events.isEmpty ? Text("No sounds yet.") : Text("No sounds match this filter."))
                     .font(.footnote)
                     .foregroundStyle(.tertiary)
                     .padding(.vertical, 8)
@@ -56,6 +57,13 @@ struct EventListSection: View {
                 }
             }
         }
+    }
+
+    private func headerTitle(count: Int) -> Text {
+        if let filter {
+            return Text(verbatim: "\(filter.title) (\(count))")
+        }
+        return Text("All sounds (\(count))")
     }
 
     private var visibleEvents: [SoundEvent] {
@@ -121,7 +129,8 @@ struct EventRow: View {
                             .foregroundStyle(event.category.color)
                     }
                     .buttonStyle(.plain)
-                    .accessibilityLabel(isCurrent && player.isPlaying ? "Pause" : "Play \(event.category.title) at \(Format.clock(event.start))")
+                    .accessibilityLabel(isCurrent && player.isPlaying ? Text("Pause") : Text("Play \(event.category.title) at \(Format.clock(event.start))"))
+                    .accessibilityIdentifier(isCurrent && player.isPlaying ? "pause-clip" : "play-clip-\(event.category.rawValue)")
                 } else {
                     Image(systemName: "waveform.slash")
                         .font(.system(size: 20))
@@ -179,7 +188,11 @@ struct EventRow: View {
             Button {
                 store.toggleFavorite(event.id, in: sessionID)
             } label: {
-                Label(event.isFavorite ? "Remove favorite" : "Favorite", systemImage: event.isFavorite ? "star.slash" : "star")
+                if event.isFavorite {
+                    Label("Remove from favorites", systemImage: "star.slash")
+                } else {
+                    Label("Add to favorites", systemImage: "star")
+                }
             }
             if let url {
                 ShareLink(item: url) {
@@ -199,6 +212,7 @@ struct EventRow: View {
         }
         .foregroundStyle(.secondary)
         .accessibilityLabel("More actions")
+        .accessibilityIdentifier("event-actions")
     }
 }
 

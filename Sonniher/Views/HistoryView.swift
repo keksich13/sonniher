@@ -61,6 +61,7 @@ struct HistoryView: View {
                             Image(systemName: "square.and.arrow.up")
                         }
                         .accessibilityLabel("Export all events")
+                        .accessibilityIdentifier("export-all")
                     }
                 }
             }

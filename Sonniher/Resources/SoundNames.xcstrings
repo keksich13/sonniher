@@ -1,0 +1,5658 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "accordion" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Accordion"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Аккордеон"
+          }
+        }
+      }
+    },
+    "acoustic_guitar" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Acoustic guitar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Акустическая гитара"
+          }
+        }
+      }
+    },
+    "air_conditioner" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Air conditioner"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кондиционер"
+          }
+        }
+      }
+    },
+    "air_horn" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Air horn"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пневматический гудок"
+          }
+        }
+      }
+    },
+    "aircraft" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Aircraft"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Воздушный транспорт"
+          }
+        }
+      }
+    },
+    "airplane" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Airplane"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Самолёт"
+          }
+        }
+      }
+    },
+    "alarm_clock" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Alarm clock"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Будильник"
+          }
+        }
+      }
+    },
+    "ambulance_siren" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ambulance siren"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сирена скорой помощи"
+          }
+        }
+      }
+    },
+    "applause" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Applause"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Аплодисменты"
+          }
+        }
+      }
+    },
+    "artillery_fire" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Artillery"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Артиллерийский огонь"
+          }
+        }
+      }
+    },
+    "babble" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Babble"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гул голосов"
+          }
+        }
+      }
+    },
+    "baby_crying" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baby crying"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плач младенца"
+          }
+        }
+      }
+    },
+    "baby_laughter" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Baby laughter"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Смех малыша"
+          }
+        }
+      }
+    },
+    "bagpipes" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bagpipes"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Волынка"
+          }
+        }
+      }
+    },
+    "banjo" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Banjo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Банджо"
+          }
+        }
+      }
+    },
+    "basketball_bounce" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ball bouncing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удары мяча"
+          }
+        }
+      }
+    },
+    "bass_drum" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bass drum"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бас-барабан"
+          }
+        }
+      }
+    },
+    "bass_guitar" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bass guitar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бас-гитара"
+          }
+        }
+      }
+    },
+    "bassoon" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bassoon"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фагот"
+          }
+        }
+      }
+    },
+    "bathtub_filling_washing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bathtub"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ванна"
+          }
+        }
+      }
+    },
+    "battle_cry" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Battle cry"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Боевой клич"
+          }
+        }
+      }
+    },
+    "bee_buzz" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bee buzz"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Жужжание пчелы"
+          }
+        }
+      }
+    },
+    "beep" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Beep"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Звуковой сигнал"
+          }
+        }
+      }
+    },
+    "bell" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bell"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Колокол"
+          }
+        }
+      }
+    },
+    "belly_laugh" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Belly laugh"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хохот"
+          }
+        }
+      }
+    },
+    "bicycle" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bicycle"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Велосипед"
+          }
+        }
+      }
+    },
+    "bicycle_bell" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bicycle bell"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Велосипедный звонок"
+          }
+        }
+      }
+    },
+    "bird" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bird"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Птица"
+          }
+        }
+      }
+    },
+    "bird_chirp_tweet" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bird chirp"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Щебет птиц"
+          }
+        }
+      }
+    },
+    "bird_flapping" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wings flapping"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хлопанье крыльев"
+          }
+        }
+      }
+    },
+    "bird_squawk" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bird squawk"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Птичий крик"
+          }
+        }
+      }
+    },
+    "bird_vocalization" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Birdsong"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пение птиц"
+          }
+        }
+      }
+    },
+    "biting" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Biting"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Откусывание"
+          }
+        }
+      }
+    },
+    "blender" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Blender"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Блендер"
+          }
+        }
+      }
+    },
+    "boat_water_vehicle" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boat"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лодка"
+          }
+        }
+      }
+    },
+    "boiling" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boiling"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кипение"
+          }
+        }
+      }
+    },
+    "booing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Booing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Освистывание"
+          }
+        }
+      }
+    },
+    "boom" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Boom"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Грохот"
+          }
+        }
+      }
+    },
+    "bowed_string_instrument" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bowed strings"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Смычковые"
+          }
+        }
+      }
+    },
+    "bowling_impact" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bowling"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Боулинг"
+          }
+        }
+      }
+    },
+    "brass_instrument" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Brass"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Медные духовые"
+          }
+        }
+      }
+    },
+    "breathing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Breathing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дыхание"
+          }
+        }
+      }
+    },
+    "burp" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Burp"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отрыжка"
+          }
+        }
+      }
+    },
+    "bus" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bus"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автобус"
+          }
+        }
+      }
+    },
+    "camera" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Camera shutter"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Затвор камеры"
+          }
+        }
+      }
+    },
+    "car_horn" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Car horn"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Автомобильный гудок"
+          }
+        }
+      }
+    },
+    "car_passing_by" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Car passing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Проезжающая машина"
+          }
+        }
+      }
+    },
+    "cat" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cat"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кошка"
+          }
+        }
+      }
+    },
+    "cat_meow" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cat meow"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мяуканье"
+          }
+        }
+      }
+    },
+    "cat_purr" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cat purr"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мурлыканье"
+          }
+        }
+      }
+    },
+    "cello" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cello"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Виолончель"
+          }
+        }
+      }
+    },
+    "chainsaw" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chainsaw"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бензопила"
+          }
+        }
+      }
+    },
+    "chatter" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chatter"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Болтовня"
+          }
+        }
+      }
+    },
+    "cheering" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cheering"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Радостные возгласы"
+          }
+        }
+      }
+    },
+    "chewing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chewing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Жевание"
+          }
+        }
+      }
+    },
+    "chicken" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chicken"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Курица"
+          }
+        }
+      }
+    },
+    "chicken_cluck" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chicken cluck"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кудахтанье"
+          }
+        }
+      }
+    },
+    "children_shouting" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Children shouting"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Детские крики"
+          }
+        }
+      }
+    },
+    "chime" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chime"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Перезвон"
+          }
+        }
+      }
+    },
+    "choir_singing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Choir"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хоровое пение"
+          }
+        }
+      }
+    },
+    "chopping_food" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chopping food"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нарезка продуктов"
+          }
+        }
+      }
+    },
+    "chopping_wood" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chopping wood"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рубка дров"
+          }
+        }
+      }
+    },
+    "chuckle_chortle" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Chuckle"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Смешок"
+          }
+        }
+      }
+    },
+    "church_bell" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Church bell"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Церковный колокол"
+          }
+        }
+      }
+    },
+    "civil_defense_siren" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Air raid siren"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сирена гражданской обороны"
+          }
+        }
+      }
+    },
+    "clapping" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clapping"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хлопки"
+          }
+        }
+      }
+    },
+    "clarinet" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clarinet"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кларнет"
+          }
+        }
+      }
+    },
+    "click" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Click"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Щелчок"
+          }
+        }
+      }
+    },
+    "clock" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Clock"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Часы"
+          }
+        }
+      }
+    },
+    "coin_dropping" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coin drop"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Падение монеты"
+          }
+        }
+      }
+    },
+    "cough" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cough"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кашель"
+          }
+        }
+      }
+    },
+    "cow_moo" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cow moo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мычание коровы"
+          }
+        }
+      }
+    },
+    "cowbell" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cowbell"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Коровий колокольчик"
+          }
+        }
+      }
+    },
+    "coyote_howl" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Coyote howl"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вой койота"
+          }
+        }
+      }
+    },
+    "cricket_chirp" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cricket chirp"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стрекот сверчка"
+          }
+        }
+      }
+    },
+    "crow_caw" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crow caw"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Карканье вороны"
+          }
+        }
+      }
+    },
+    "crowd" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crowd"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Толпа"
+          }
+        }
+      }
+    },
+    "crumpling_crinkling" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crumpling"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шуршание"
+          }
+        }
+      }
+    },
+    "crushing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crushing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Раздавливание"
+          }
+        }
+      }
+    },
+    "crying_sobbing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crying"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плач"
+          }
+        }
+      }
+    },
+    "cutlery_silverware" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cutlery"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Столовые приборы"
+          }
+        }
+      }
+    },
+    "cymbal" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cymbal"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тарелка"
+          }
+        }
+      }
+    },
+    "didgeridoo" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Didgeridoo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Диджериду"
+          }
+        }
+      }
+    },
+    "disc_scratching" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Record scratching"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скретч"
+          }
+        }
+      }
+    },
+    "dishes_pots_pans" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dishes"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Посуда"
+          }
+        }
+      }
+    },
+    "dog" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dog"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Собака"
+          }
+        }
+      }
+    },
+    "dog_bark" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dog bark"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лай собаки"
+          }
+        }
+      }
+    },
+    "dog_bow_wow" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dog barking"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Собачий лай"
+          }
+        }
+      }
+    },
+    "dog_growl" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dog growl"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рычание собаки"
+          }
+        }
+      }
+    },
+    "dog_howl" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dog howl"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вой собаки"
+          }
+        }
+      }
+    },
+    "dog_whimper" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dog whimper"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скулёж собаки"
+          }
+        }
+      }
+    },
+    "door" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Door"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дверь"
+          }
+        }
+      }
+    },
+    "door_bell" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Doorbell"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дверной звонок"
+          }
+        }
+      }
+    },
+    "door_slam" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Door slam"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хлопок двери"
+          }
+        }
+      }
+    },
+    "door_sliding" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sliding door"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Раздвижная дверь"
+          }
+        }
+      }
+    },
+    "double_bass" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Double bass"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Контрабас"
+          }
+        }
+      }
+    },
+    "drawer_open_close" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drawer"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выдвижной ящик"
+          }
+        }
+      }
+    },
+    "drill" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drill"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дрель"
+          }
+        }
+      }
+    },
+    "drum" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drum"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Барабан"
+          }
+        }
+      }
+    },
+    "drum_kit" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Drum kit"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ударная установка"
+          }
+        }
+      }
+    },
+    "duck_quack" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Duck quack"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кряканье утки"
+          }
+        }
+      }
+    },
+    "electric_guitar" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Electric guitar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Электрогитара"
+          }
+        }
+      }
+    },
+    "electric_piano" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Electric piano"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Электропиано"
+          }
+        }
+      }
+    },
+    "electric_shaver" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Electric shaver"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Электробритва"
+          }
+        }
+      }
+    },
+    "electronic_organ" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Electronic organ"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Электроорган"
+          }
+        }
+      }
+    },
+    "elk_bugle" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Elk bugle"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рёв оленя"
+          }
+        }
+      }
+    },
+    "emergency_vehicle" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Emergency vehicle"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Спецтранспорт"
+          }
+        }
+      }
+    },
+    "engine" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Engine"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Двигатель"
+          }
+        }
+      }
+    },
+    "engine_accelerating_revving" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Engine revving"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рёв двигателя"
+          }
+        }
+      }
+    },
+    "engine_idling" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Engine idling"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Двигатель на холостом ходу"
+          }
+        }
+      }
+    },
+    "engine_knocking" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Engine knocking"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стук двигателя"
+          }
+        }
+      }
+    },
+    "engine_starting" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Engine starting"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запуск двигателя"
+          }
+        }
+      }
+    },
+    "eruption" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Eruption"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Извержение"
+          }
+        }
+      }
+    },
+    "finger_snapping" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Finger snap"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Щелчок пальцами"
+          }
+        }
+      }
+    },
+    "fire" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fire"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Огонь"
+          }
+        }
+      }
+    },
+    "fire_crackle" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Crackling fire"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Треск огня"
+          }
+        }
+      }
+    },
+    "fire_engine_siren" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fire engine siren"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сирена пожарной машины"
+          }
+        }
+      }
+    },
+    "firecracker" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Firecracker"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Петарда"
+          }
+        }
+      }
+    },
+    "fireworks" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fireworks"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фейерверк"
+          }
+        }
+      }
+    },
+    "flute" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Flute"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Флейта"
+          }
+        }
+      }
+    },
+    "fly_buzz" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fly buzz"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Жужжание мухи"
+          }
+        }
+      }
+    },
+    "foghorn" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Foghorn"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Туманный горн"
+          }
+        }
+      }
+    },
+    "fowl" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fowl"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Домашняя птица"
+          }
+        }
+      }
+    },
+    "french_horn" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "French horn"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Валторна"
+          }
+        }
+      }
+    },
+    "frog" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frog"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лягушка"
+          }
+        }
+      }
+    },
+    "frog_croak" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frog croak"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кваканье лягушки"
+          }
+        }
+      }
+    },
+    "frying_food" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Frying"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Жарка"
+          }
+        }
+      }
+    },
+    "gargling" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gargling"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Полоскание горла"
+          }
+        }
+      }
+    },
+    "gasp" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gasp"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Резкий вдох"
+          }
+        }
+      }
+    },
+    "giggle" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giggle"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хихиканье"
+          }
+        }
+      }
+    },
+    "giggling" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Giggling"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хихиканье"
+          }
+        }
+      }
+    },
+    "glass_breaking" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glass breaking"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бьющееся стекло"
+          }
+        }
+      }
+    },
+    "glass_clink" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glass clink"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Звон стекла"
+          }
+        }
+      }
+    },
+    "glockenspiel" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glockenspiel"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Глокеншпиль"
+          }
+        }
+      }
+    },
+    "gong" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gong"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гонг"
+          }
+        }
+      }
+    },
+    "goose_honk" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Goose honk"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гоготание гуся"
+          }
+        }
+      }
+    },
+    "guitar" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guitar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гитара"
+          }
+        }
+      }
+    },
+    "guitar_strum" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guitar strum"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гитарный бой"
+          }
+        }
+      }
+    },
+    "guitar_tapping" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Guitar tapping"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тэппинг на гитаре"
+          }
+        }
+      }
+    },
+    "gunshot_gunfire" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gunshot"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выстрел"
+          }
+        }
+      }
+    },
+    "gurgling" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gurgling"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бульканье"
+          }
+        }
+      }
+    },
+    "hair_dryer" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hair dryer"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фен"
+          }
+        }
+      }
+    },
+    "hammer" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hammer"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Молоток"
+          }
+        }
+      }
+    },
+    "hammond_organ" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hammond organ"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Орган Хаммонда"
+          }
+        }
+      }
+    },
+    "harmonica" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Harmonica"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Губная гармошка"
+          }
+        }
+      }
+    },
+    "harp" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Harp"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Арфа"
+          }
+        }
+      }
+    },
+    "harpsichord" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Harpsichord"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Клавесин"
+          }
+        }
+      }
+    },
+    "hedge_trimmer" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hedge trimmer"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кусторез"
+          }
+        }
+      }
+    },
+    "helicopter" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Helicopter"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вертолёт"
+          }
+        }
+      }
+    },
+    "hi_hat" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hi-hat"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хай-хэт"
+          }
+        }
+      }
+    },
+    "hiccup" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hiccup"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Икота"
+          }
+        }
+      }
+    },
+    "horse_clip_clop" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hooves"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цокот копыт"
+          }
+        }
+      }
+    },
+    "horse_neigh" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Horse neigh"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ржание лошади"
+          }
+        }
+      }
+    },
+    "hum" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hum"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гул"
+          }
+        }
+      }
+    },
+    "humming" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Humming"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Напевание"
+          }
+        }
+      }
+    },
+    "insect" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insect"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Насекомое"
+          }
+        }
+      }
+    },
+    "keyboard_musical" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keyboard"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Клавишные"
+          }
+        }
+      }
+    },
+    "keys_jangling" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keys jangling"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Звон ключей"
+          }
+        }
+      }
+    },
+    "knock" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Knock"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стук"
+          }
+        }
+      }
+    },
+    "laughter" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Laughter"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Смех"
+          }
+        }
+      }
+    },
+    "lawn_mower" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lawn mower"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Газонокосилка"
+          }
+        }
+      }
+    },
+    "lion_roar" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lion roar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рык льва"
+          }
+        }
+      }
+    },
+    "liquid_dripping" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dripping"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Капание"
+          }
+        }
+      }
+    },
+    "liquid_filling_container" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Filling a container"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Наполнение ёмкости"
+          }
+        }
+      }
+    },
+    "liquid_pouring" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pouring"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Наливание"
+          }
+        }
+      }
+    },
+    "liquid_sloshing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sloshing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бултыхание"
+          }
+        }
+      }
+    },
+    "liquid_splashing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Splashing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плеск"
+          }
+        }
+      }
+    },
+    "liquid_spraying" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Spraying"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Распыление"
+          }
+        }
+      }
+    },
+    "liquid_squishing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Squishing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хлюпанье"
+          }
+        }
+      }
+    },
+    "liquid_trickle_dribble" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trickle"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Струйка"
+          }
+        }
+      }
+    },
+    "loud_noise" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loud noise"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Громкий звук"
+          }
+        }
+      }
+    },
+    "mallet_percussion" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mallet percussion"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мелодические ударные"
+          }
+        }
+      }
+    },
+    "mandolin" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mandolin"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мандолина"
+          }
+        }
+      }
+    },
+    "marimba_xylophone" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Marimba"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ксилофон"
+          }
+        }
+      }
+    },
+    "mechanical_fan" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Fan"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вентилятор"
+          }
+        }
+      }
+    },
+    "microwave_oven" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Microwave"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Микроволновка"
+          }
+        }
+      }
+    },
+    "mosquito_buzz" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mosquito"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Писк комара"
+          }
+        }
+      }
+    },
+    "motorboat_speedboat" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Motorboat"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Моторная лодка"
+          }
+        }
+      }
+    },
+    "motorcycle" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Motorcycle"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Мотоцикл"
+          }
+        }
+      }
+    },
+    "music" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Music"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Музыка"
+          }
+        }
+      }
+    },
+    "noise" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Noise"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шум"
+          }
+        }
+      }
+    },
+    "nose_blowing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Nose blowing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сморкание"
+          }
+        }
+      }
+    },
+    "oboe" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oboe"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гобой"
+          }
+        }
+      }
+    },
+    "ocean" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ocean"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Океан"
+          }
+        }
+      }
+    },
+    "orchestra" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Orchestra"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Оркестр"
+          }
+        }
+      }
+    },
+    "organ" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Organ"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Орган"
+          }
+        }
+      }
+    },
+    "owl_hoot" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Owl hoot"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Уханье совы"
+          }
+        }
+      }
+    },
+    "pant" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Panting"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тяжёлое дыхание"
+          }
+        }
+      }
+    },
+    "percussion" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Percussion"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ударные"
+          }
+        }
+      }
+    },
+    "person_running" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Running"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бег"
+          }
+        }
+      }
+    },
+    "person_shuffling" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shuffling feet"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шарканье"
+          }
+        }
+      }
+    },
+    "person_walking" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Footsteps"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шаги"
+          }
+        }
+      }
+    },
+    "piano" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Piano"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фортепиано"
+          }
+        }
+      }
+    },
+    "pig_oink" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pig oink"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хрюканье"
+          }
+        }
+      }
+    },
+    "pigeon_dove_coo" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pigeon coo"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Воркование голубя"
+          }
+        }
+      }
+    },
+    "pink_noise" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pink noise"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Розовый шум"
+          }
+        }
+      }
+    },
+    "playing_badminton" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Badminton"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бадминтон"
+          }
+        }
+      }
+    },
+    "playing_hockey" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hockey"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хоккей"
+          }
+        }
+      }
+    },
+    "playing_squash" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Squash"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сквош"
+          }
+        }
+      }
+    },
+    "playing_table_tennis" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Table tennis"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Настольный теннис"
+          }
+        }
+      }
+    },
+    "playing_tennis" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tennis"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Теннис"
+          }
+        }
+      }
+    },
+    "playing_volleyball" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Volleyball"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Волейбол"
+          }
+        }
+      }
+    },
+    "plucked_string_instrument" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Plucked strings"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Щипковый инструмент"
+          }
+        }
+      }
+    },
+    "police_siren" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Police siren"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Полицейская сирена"
+          }
+        }
+      }
+    },
+    "power_tool" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power tool"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Электроинструмент"
+          }
+        }
+      }
+    },
+    "power_windows" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Power windows"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Электростеклоподъёмник"
+          }
+        }
+      }
+    },
+    "printer" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Printer"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Принтер"
+          }
+        }
+      }
+    },
+    "race_car" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Race car"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гоночная машина"
+          }
+        }
+      }
+    },
+    "rail_transport" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rail transport"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рельсовый транспорт"
+          }
+        }
+      }
+    },
+    "railroad_car" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Railroad car"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вагон"
+          }
+        }
+      }
+    },
+    "rain" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rain"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дождь"
+          }
+        }
+      }
+    },
+    "raindrop" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Raindrops"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Капли дождя"
+          }
+        }
+      }
+    },
+    "rapping" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rapping"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рэп"
+          }
+        }
+      }
+    },
+    "ratchet_and_pawl" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ratchet"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Трещотка"
+          }
+        }
+      }
+    },
+    "rattle_instrument" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rattle"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Погремушка"
+          }
+        }
+      }
+    },
+    "refrigerator" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Refrigerator"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Холодильник"
+          }
+        }
+      }
+    },
+    "reverse_beeps" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Reversing beeps"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сигнал заднего хода"
+          }
+        }
+      }
+    },
+    "ringtone" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ringtone"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Рингтон"
+          }
+        }
+      }
+    },
+    "rooster_crow" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rooster crow"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Крик петуха"
+          }
+        }
+      }
+    },
+    "rope_skipping" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jump rope"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скакалка"
+          }
+        }
+      }
+    },
+    "rowboat_canoe_kayak" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rowing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гребля"
+          }
+        }
+      }
+    },
+    "sailing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sailing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Парусник"
+          }
+        }
+      }
+    },
+    "saw" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saw"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пила"
+          }
+        }
+      }
+    },
+    "saxophone" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Saxophone"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Саксофон"
+          }
+        }
+      }
+    },
+    "scissors" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scissors"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ножницы"
+          }
+        }
+      }
+    },
+    "screaming" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Screaming"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пронзительный крик"
+          }
+        }
+      }
+    },
+    "scuba_diving" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scuba diving"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дайвинг"
+          }
+        }
+      }
+    },
+    "sea_waves" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waves"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Морские волны"
+          }
+        }
+      }
+    },
+    "sewing_machine" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sewing machine"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Швейная машинка"
+          }
+        }
+      }
+    },
+    "sheep_bleat" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sheep bleat"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Блеяние овцы"
+          }
+        }
+      }
+    },
+    "shofar" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shofar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шофар"
+          }
+        }
+      }
+    },
+    "shout" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Shout"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Крик"
+          }
+        }
+      }
+    },
+    "sigh" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sigh"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вздох"
+          }
+        }
+      }
+    },
+    "silence" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Silence"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тишина"
+          }
+        }
+      }
+    },
+    "singing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Singing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пение"
+          }
+        }
+      }
+    },
+    "singing_bowl" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Singing bowl"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поющая чаша"
+          }
+        }
+      }
+    },
+    "sink_filling_washing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sink"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Раковина"
+          }
+        }
+      }
+    },
+    "siren" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Siren"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сирена"
+          }
+        }
+      }
+    },
+    "sitar" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sitar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ситар"
+          }
+        }
+      }
+    },
+    "skateboard" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skateboard"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скейтборд"
+          }
+        }
+      }
+    },
+    "skiing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Skiing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Лыжи"
+          }
+        }
+      }
+    },
+    "slap_smack" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slap"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шлепок"
+          }
+        }
+      }
+    },
+    "slurp" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slurp"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Прихлёбывание"
+          }
+        }
+      }
+    },
+    "smoke_detector" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Smoke alarm"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Датчик дыма"
+          }
+        }
+      }
+    },
+    "snake_hiss" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snake hiss"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шипение змеи"
+          }
+        }
+      }
+    },
+    "snake_rattle" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rattlesnake"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Треск гремучей змеи"
+          }
+        }
+      }
+    },
+    "snare_drum" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snare drum"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Малый барабан"
+          }
+        }
+      }
+    },
+    "sneeze" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sneeze"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чихание"
+          }
+        }
+      }
+    },
+    "snicker" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snicker"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сдавленный смешок"
+          }
+        }
+      }
+    },
+    "snoring" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snoring"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Храп"
+          }
+        }
+      }
+    },
+    "speech" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Speech"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Речь"
+          }
+        }
+      }
+    },
+    "squeak" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Squeak"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скрип"
+          }
+        }
+      }
+    },
+    "static" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Static"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Помехи"
+          }
+        }
+      }
+    },
+    "steel_guitar_slide_guitar" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Slide guitar"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Слайд-гитара"
+          }
+        }
+      }
+    },
+    "steelpan" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Steelpan"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стилпан"
+          }
+        }
+      }
+    },
+    "stream_burbling" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Stream"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Журчание ручья"
+          }
+        }
+      }
+    },
+    "subway_metro" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Subway"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Метро"
+          }
+        }
+      }
+    },
+    "synthesizer" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Synthesizer"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Синтезатор"
+          }
+        }
+      }
+    },
+    "tabla" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tabla"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Табла"
+          }
+        }
+      }
+    },
+    "tambourine" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tambourine"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Бубен"
+          }
+        }
+      }
+    },
+    "tap" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tap"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Постукивание"
+          }
+        }
+      }
+    },
+    "tearing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tearing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разрывание"
+          }
+        }
+      }
+    },
+    "telephone" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Telephone"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Телефон"
+          }
+        }
+      }
+    },
+    "telephone_bell_ringing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Phone ringing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Звонок телефона"
+          }
+        }
+      }
+    },
+    "theremin" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Theremin"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Терменвокс"
+          }
+        }
+      }
+    },
+    "throat_clearing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Throat clearing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Откашливание"
+          }
+        }
+      }
+    },
+    "thump_thud" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thud"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Глухой удар"
+          }
+        }
+      }
+    },
+    "thunder" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thunder"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гром"
+          }
+        }
+      }
+    },
+    "thunderstorm" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Thunderstorm"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гроза"
+          }
+        }
+      }
+    },
+    "tick" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tick"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тиканье"
+          }
+        }
+      }
+    },
+    "tick_tock" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tick-tock"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тик-так"
+          }
+        }
+      }
+    },
+    "timpani" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Timpani"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Литавры"
+          }
+        }
+      }
+    },
+    "toilet_flush" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toilet flush"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Смыв унитаза"
+          }
+        }
+      }
+    },
+    "toothbrush" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Toothbrush"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Зубная щётка"
+          }
+        }
+      }
+    },
+    "traffic_noise" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Traffic"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шум транспорта"
+          }
+        }
+      }
+    },
+    "train" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Train"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поезд"
+          }
+        }
+      }
+    },
+    "train_horn" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Train horn"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Гудок поезда"
+          }
+        }
+      }
+    },
+    "train_wheels_squealing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Train wheels squealing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скрежет колёс поезда"
+          }
+        }
+      }
+    },
+    "train_whistle" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Train whistle"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Свисток поезда"
+          }
+        }
+      }
+    },
+    "trombone" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trombone"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тромбон"
+          }
+        }
+      }
+    },
+    "truck" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Truck"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Грузовик"
+          }
+        }
+      }
+    },
+    "trumpet" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Trumpet"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Труба"
+          }
+        }
+      }
+    },
+    "tuning_fork" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tuning fork"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Камертон"
+          }
+        }
+      }
+    },
+    "turkey_gobble" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Turkey gobble"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Крик индюка"
+          }
+        }
+      }
+    },
+    "typewriter" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typewriter"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пишущая машинка"
+          }
+        }
+      }
+    },
+    "typing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Typing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Печатание"
+          }
+        }
+      }
+    },
+    "typing_computer_keyboard" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Keyboard typing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Набор на клавиатуре"
+          }
+        }
+      }
+    },
+    "ukulele" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ukulele"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Укулеле"
+          }
+        }
+      }
+    },
+    "underwater_bubbling" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bubbling"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пузыри под водой"
+          }
+        }
+      }
+    },
+    "vacuum_cleaner" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vacuum cleaner"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пылесос"
+          }
+        }
+      }
+    },
+    "vehicle_skidding" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tires skidding"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Визг шин"
+          }
+        }
+      }
+    },
+    "vibraphone" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vibraphone"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вибрафон"
+          }
+        }
+      }
+    },
+    "violin_fiddle" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Violin"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Скрипка"
+          }
+        }
+      }
+    },
+    "water" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Water"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вода"
+          }
+        }
+      }
+    },
+    "water_pump" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Water pump"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Водяной насос"
+          }
+        }
+      }
+    },
+    "water_tap_faucet" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Running tap"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вода из крана"
+          }
+        }
+      }
+    },
+    "waterfall" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Waterfall"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Водопад"
+          }
+        }
+      }
+    },
+    "whale_vocalization" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Whale song"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пение кита"
+          }
+        }
+      }
+    },
+    "wheeze" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wheeze"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хрип"
+          }
+        }
+      }
+    },
+    "whispering" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Whispering"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шёпот"
+          }
+        }
+      }
+    },
+    "whistling" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Whistling"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Свист"
+          }
+        }
+      }
+    },
+    "white_noise" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "White noise"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Белый шум"
+          }
+        }
+      }
+    },
+    "whoosh_swoosh_swish" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Whoosh"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Свист воздуха"
+          }
+        }
+      }
+    },
+    "wind" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wind"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ветер"
+          }
+        }
+      }
+    },
+    "wind_chime" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wind chime"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Музыка ветра"
+          }
+        }
+      }
+    },
+    "wind_instrument" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wind instrument"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Духовой инструмент"
+          }
+        }
+      }
+    },
+    "wind_noise_microphone" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wind noise"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шум ветра в микрофоне"
+          }
+        }
+      }
+    },
+    "wind_rustling_leaves" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Rustling leaves"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шелест листьев"
+          }
+        }
+      }
+    },
+    "wood_cracking" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wood cracking"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Треск дерева"
+          }
+        }
+      }
+    },
+    "writing" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Writing"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Письмо от руки"
+          }
+        }
+      }
+    },
+    "yell" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yell"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Громкий крик"
+          }
+        }
+      }
+    },
+    "yodeling" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yodeling"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Йодль"
+          }
+        }
+      }
+    },
+    "zipper" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zipper"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Молния"
+          }
+        }
+      }
+    },
+    "zither" : {
+      "comment" : "Name of a sound class from Apple's sound classifier",
+      "extractionState" : "manual",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zither"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Цитра"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

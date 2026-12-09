@@ -31,9 +31,9 @@ struct EventsCSV: Transferable {
                 let fields: [String] = [
                     formatter.string(from: night.start),
                     formatter.string(from: event.start),
-                    event.category.title,
-                    event.detectedCategory.title,
-                    event.detailName,
+                    event.category.rawValue,
+                    event.detectedCategory.rawValue,
+                    event.topLabel,
                     String(format: "%.1f", event.duration),
                     String(format: "%.0f", event.peakLevel),
                     String(format: "%.2f", event.confidence),

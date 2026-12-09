@@ -17,6 +17,7 @@ struct SettingsView: View {
                         ForEach(Sensitivity.allCases) { Text($0.title).tag($0) }
                     }
                     .pickerStyle(.segmented)
+                    .accessibilityIdentifier("sensitivity-picker")
                 } header: {
                     Text("Detection sensitivity")
                 } footer: {
@@ -32,9 +33,10 @@ struct SettingsView: View {
                                 Image(systemName: category.systemImage).foregroundStyle(category.color)
                             }
                         }
+                        .accessibilityIdentifier("clips-\(category.rawValue)")
                     }
                     Stepper(value: $settingsStore.settings.maxClipSeconds, in: 10...120, step: 5) {
-                        LabeledContent("Longest clip", value: "\(settingsStore.settings.maxClipSeconds) s")
+                        LabeledContent("Longest clip", value: Format.shortDuration(TimeInterval(settingsStore.settings.maxClipSeconds)))
                     }
                 } header: {
                     Text("Save clips for")
@@ -45,7 +47,7 @@ struct SettingsView: View {
                 Section {
                     Picker("Start detecting", selection: $settingsStore.settings.startDelayMinutes) {
                         ForEach(TonightView.delayOptions, id: \.self) { minutes in
-                            Text(minutes == 0 ? "Right away" : "After \(minutes) min").tag(minutes)
+                            StartDelayLabel.text(minutes).tag(minutes)
                         }
                     }
                     Picker("Stop automatically", selection: $settingsStore.settings.autoStopHours) {
@@ -55,6 +57,7 @@ struct SettingsView: View {
                         }
                     }
                     Toggle("Keep screen on", isOn: $settingsStore.settings.keepScreenOn)
+                        .accessibilityIdentifier("keep-screen-on")
                 } header: {
                     Text("Night")
                 } footer: {
@@ -72,6 +75,7 @@ struct SettingsView: View {
                     Button("Delete all nights", role: .destructive) {
                         confirmDeleteAll = true
                     }
+                    .accessibilityIdentifier("delete-all")
                     .disabled(store.sessions.allSatisfy(\.isActive))
                 } header: {
                     Text("Storage")
@@ -93,6 +97,7 @@ struct SettingsView: View {
                     Button("Show welcome tips again") {
                         onboarded = false
                     }
+                    .accessibilityIdentifier("show-onboarding")
                     LabeledContent("Version", value: Self.versionString)
                 } header: {
                     Text("About")

@@ -8,8 +8,8 @@ struct OnboardingView: View {
         let id: Int
         let icon: String
         let color: Color
-        let title: String
-        let text: String
+        let title: LocalizedStringKey
+        let text: LocalizedStringKey
     }
 
     private let pages = [
@@ -55,7 +55,7 @@ struct OnboardingView: View {
                     }
                 }
             } label: {
-                Text(page < pages.count - 1 ? "Next" : "Allow microphone")
+                (page < pages.count - 1 ? Text("Next") : Text("Allow microphone"))
                     .font(.headline)
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 6)
@@ -64,11 +64,13 @@ struct OnboardingView: View {
             .controlSize(.large)
             .buttonBorderShape(.capsule)
             .padding(.horizontal, 24)
+            .accessibilityIdentifier("onboarding-next")
 
             Button("Not now", action: onFinish)
                 .font(.subheadline)
                 .foregroundStyle(.secondary)
                 .padding(.bottom, 16)
+                .accessibilityIdentifier("onboarding-skip")
         }
         .screenBackground()
         .preferredColorScheme(.dark)

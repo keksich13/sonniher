@@ -8,11 +8,12 @@ struct SonniherApp: App {
     @StateObject private var player = ClipPlayer()
 
     init() {
-        let settings = SettingsStore()
         #if DEBUG
+        DemoData.prepareDefaults()
+        let settings = SettingsStore()
         let store = DemoData.isEnabled ? DemoData.makeStore() : SessionStore()
-        if DemoData.isEnabled { UserDefaults.standard.set(true, forKey: "sonniher.onboarded") }
         #else
+        let settings = SettingsStore()
         let store = SessionStore()
         #endif
         _settings = StateObject(wrappedValue: settings)

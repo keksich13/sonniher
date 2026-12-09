@@ -146,7 +146,7 @@ final class SessionModelTests: XCTestCase {
         let lines = text.split(separator: "\n")
         XCTAssertEqual(lines.count, 2)
         XCTAssertTrue(lines[0].hasPrefix("night_start,event_start,label"))
-        XCTAssertTrue(lines[1].contains(",Snoring,Snoring,Snoring,4.0,12,0.80,no,"))
+        XCTAssertTrue(lines[1].contains(",snoring,snoring,snoring,4.0,12,0.80,no,"))
         XCTAssertEqual(EventsCSV.escape("Cough, sneeze"), "\"Cough, sneeze\"")
     }
 }

@@ -21,11 +21,11 @@ struct NightJournalCard: View {
     }
 
     private static let ratings = [
-        Rating(value: 1, symbol: "cloud.bolt.rain.fill", label: "Awful"),
-        Rating(value: 2, symbol: "cloud.rain.fill", label: "Poor"),
-        Rating(value: 3, symbol: "cloud.sun.fill", label: "Okay"),
-        Rating(value: 4, symbol: "sun.min.fill", label: "Good"),
-        Rating(value: 5, symbol: "sun.max.fill", label: "Great"),
+        Rating(value: 1, symbol: "cloud.bolt.rain.fill", label: String(localized: "Awful", comment: "Wake-up feeling, 1 of 5")),
+        Rating(value: 2, symbol: "cloud.rain.fill", label: String(localized: "Poor", comment: "Wake-up feeling, 2 of 5")),
+        Rating(value: 3, symbol: "cloud.sun.fill", label: String(localized: "Okay", comment: "Wake-up feeling, 3 of 5")),
+        Rating(value: 4, symbol: "sun.min.fill", label: String(localized: "Good", comment: "Wake-up feeling, 4 of 5")),
+        Rating(value: 5, symbol: "sun.max.fill", label: String(localized: "Great", comment: "Wake-up feeling, 5 of 5")),
     ]
 
     var body: some View {
@@ -58,6 +58,7 @@ struct NightJournalCard: View {
                         }
                         .buttonStyle(.plain)
                         .accessibilityLabel(rating.label)
+                        .accessibilityIdentifier("rating-\(rating.value)")
                         .accessibilityAddTraits(selected ? .isSelected : [])
                     }
                 }
@@ -69,6 +70,7 @@ struct NightJournalCard: View {
             ))
 
             TextField("Add a note (dreams, how you slept…)", text: $note, axis: .vertical)
+                .accessibilityIdentifier("night-note")
                 .lineLimit(2...6)
                 .padding(10)
                 .background(RoundedRectangle(cornerRadius: 12).fill(Color.white.opacity(0.06)))

@@ -24,7 +24,7 @@ final class NightRecorder: ObservableObject {
         var errorDescription: String? {
             switch self {
             case .permissionDenied:
-                return "Sonniher needs microphone access to hear sounds at night. You can turn it on in Settings."
+                return String(localized: "Sonniher needs microphone access to hear sounds at night. You can turn it on in Settings.")
             }
         }
     }

@@ -1,0 +1,2 @@
+/* Shown when Sonniher asks for the microphone. */
+"NSMicrophoneUsageDescription" = "Sonniher listens while you sleep to detect snoring, sleep talking and other sounds. Audio is analyzed on your iPhone and never uploaded.";

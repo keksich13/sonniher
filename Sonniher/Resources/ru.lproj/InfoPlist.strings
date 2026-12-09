@@ -1,0 +1,2 @@
+/* Shown when Sonniher asks for the microphone. */
+"NSMicrophoneUsageDescription" = "Sonniher слушает, пока вы спите, чтобы распознавать храп, речь во сне и другие звуки. Звук анализируется на вашем iPhone и никуда не загружается.";

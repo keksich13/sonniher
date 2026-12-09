@@ -1,0 +1,2267 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "%@ in bed" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@ в постели"
+          }
+        }
+      }
+    },
+    "%lld nights" : {
+      "comment" : "Number of nights",
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld night"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld nights"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ночи"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ночей"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ночь"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld ночи"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld points higher" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld point higher"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld points higher"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "На %lld балла выше"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "На %lld баллов выше"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "На %lld балл выше"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "На %lld балла выше"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld points lower" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld point lower"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "%lld points lower"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "variations" : {
+            "plural" : {
+              "few" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "На %lld балла ниже"
+                }
+              },
+              "many" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "На %lld баллов ниже"
+                }
+              },
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "На %lld балл ниже"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "На %lld балла ниже"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "%lld vs %lld" : {
+      "comment" : "Average Snore Score with a factor vs without it",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%1$lld против %2$lld"
+          }
+        }
+      }
+    },
+    "+%lld dB" : {
+      "comment" : "Loudness above the room's background",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "+%lld дБ"
+          }
+        }
+      }
+    },
+    "30 days" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 дней"
+          }
+        }
+      }
+    },
+    "30 nights" : {
+      "comment" : "Trends range",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 ночей"
+          }
+        }
+      }
+    },
+    "7 days" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 дней"
+          }
+        }
+      }
+    },
+    "7 nights" : {
+      "comment" : "Trends range",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "7 ночей"
+          }
+        }
+      }
+    },
+    "90 days" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "90 дней"
+          }
+        }
+      }
+    },
+    "A start delay skips the time you're still awake, reading or talking. Settings apply from the next night." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Задержка старта пропускает время, когда вы ещё не спите, читаете или разговариваете. Настройки применяются со следующей ночи."
+          }
+        }
+      }
+    },
+    "About" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "О приложении"
+          }
+        }
+      }
+    },
+    "Add a note (dreams, how you slept…)" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавьте заметку (сны, как спалось…)"
+          }
+        }
+      }
+    },
+    "Add to favorites" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добавить в избранное"
+          }
+        }
+      }
+    },
+    "After %lld h" : {
+      "comment" : "Stop automatically after this many hours",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Через %lld ч"
+          }
+        }
+      }
+    },
+    "After %lld min" : {
+      "comment" : "Start detecting after this many minutes",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Через %lld мин"
+          }
+        }
+      }
+    },
+    "Alcohol" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Алкоголь"
+          }
+        }
+      }
+    },
+    "All" : {
+      "comment" : "Trends range: all nights",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все"
+          }
+        }
+      }
+    },
+    "All sounds" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все звуки"
+          }
+        }
+      }
+    },
+    "All sounds (%lld)" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Все звуки (%lld)"
+          }
+        }
+      }
+    },
+    "Allow microphone" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Разрешить микрофон"
+          }
+        }
+      }
+    },
+    "Anything different tonight?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Что-то особенное сегодня?"
+          }
+        }
+      }
+    },
+    "Average Snore Score on nights with each tag compared with nights without it." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Средний индекс храпа в ночи с отметкой по сравнению с ночами без неё."
+          }
+        }
+      }
+    },
+    "Average night" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Средняя ночь"
+          }
+        }
+      }
+    },
+    "Awful" : {
+      "comment" : "Wake-up feeling, 1 of 5",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ужасно"
+          }
+        }
+      }
+    },
+    "Balanced for most bedrooms." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подходит для большинства спален."
+          }
+        }
+      }
+    },
+    "Bigger dots are louder." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чем больше точка, тем громче звук."
+          }
+        }
+      }
+    },
+    "Breath" : {
+      "comment" : "Short label under an icon",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дыхание"
+          }
+        }
+      }
+    },
+    "Breathing" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Дыхание"
+          }
+        }
+      }
+    },
+    "Caffeine" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кофеин"
+          }
+        }
+      }
+    },
+    "Cancel" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отмена"
+          }
+        }
+      }
+    },
+    "Catches quiet sounds too. Best when the phone is far from the bed." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Улавливает и тихие звуки. Лучше всего, если телефон далеко от кровати."
+          }
+        }
+      }
+    },
+    "Change label" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Изменить метку"
+          }
+        }
+      }
+    },
+    "Cough" : {
+      "comment" : "Short label under an icon",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кашель"
+          }
+        }
+      }
+    },
+    "Cough & sneeze" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Кашель и чих"
+          }
+        }
+      }
+    },
+    "Couldn't start" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не удалось начать"
+          }
+        }
+      }
+    },
+    "Delete" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить"
+          }
+        }
+      }
+    },
+    "Delete all nights" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить все ночи"
+          }
+        }
+      }
+    },
+    "Delete all nights and recordings?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить все ночи и записи?"
+          }
+        }
+      }
+    },
+    "Delete clips older than" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалять записи старше"
+          }
+        }
+      }
+    },
+    "Delete everything" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить всё"
+          }
+        }
+      }
+    },
+    "Delete night" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить ночь"
+          }
+        }
+      }
+    },
+    "Delete this night and all its clips?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить эту ночь и все её записи?"
+          }
+        }
+      }
+    },
+    "Delete this sound?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удалить этот звук?"
+          }
+        }
+      }
+    },
+    "Detection sensitivity" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чувствительность распознавания"
+          }
+        }
+      }
+    },
+    "Detection starts at %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Распознавание начнётся в %@"
+          }
+        }
+      }
+    },
+    "Dim screen" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Затемнить экран"
+          }
+        }
+      }
+    },
+    "Done" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готово"
+          }
+        }
+      }
+    },
+    "Dreamt about a train. Woke up once around 3." : {
+      "comment" : "Sample note in demo data",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Снился поезд. Одно пробуждение около 3 часов."
+          }
+        }
+      }
+    },
+    "Ended unexpectedly" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Завершилась неожиданно"
+          }
+        }
+      }
+    },
+    "Epic" : {
+      "comment" : "Snore score level",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эпический"
+          }
+        }
+      }
+    },
+    "Events" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "События"
+          }
+        }
+      }
+    },
+    "Exercised" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Спорт"
+          }
+        }
+      }
+    },
+    "Export" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Экспорт"
+          }
+        }
+      }
+    },
+    "Export all events" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Экспортировать все события"
+          }
+        }
+      }
+    },
+    "Export all events (CSV)" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Экспорт всех событий (CSV)"
+          }
+        }
+      }
+    },
+    "Export events (CSV)" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Экспорт событий (CSV)"
+          }
+        }
+      }
+    },
+    "Extra pillow" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доп. подушка"
+          }
+        }
+      }
+    },
+    "Factors" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Факторы"
+          }
+        }
+      }
+    },
+    "Factors and remedies" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Факторы и средства"
+          }
+        }
+      }
+    },
+    "Favorite" : {
+      "comment" : "Marks a clip that is a favorite",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Избранное"
+          }
+        }
+      }
+    },
+    "Favorite clips are never deleted automatically. Counts and charts stay when clips are removed." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Избранные записи никогда не удаляются автоматически. Счётчики и графики остаются после удаления записей."
+          }
+        }
+      }
+    },
+    "Favorites only" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Только избранное"
+          }
+        }
+      }
+    },
+    "Filter sounds" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Фильтр звуков"
+          }
+        }
+      }
+    },
+    "Finishing…" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Завершение…"
+          }
+        }
+      }
+    },
+    "For the best results" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Для лучших результатов"
+          }
+        }
+      }
+    },
+    "Good" : {
+      "comment" : "Wake-up feeling, 4 of 5",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хорошо"
+          }
+        }
+      }
+    },
+    "Good afternoon" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добрый день"
+          }
+        }
+      }
+    },
+    "Good morning" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доброе утро"
+          }
+        }
+      }
+    },
+    "Good night" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Доброй ночи"
+          }
+        }
+      }
+    },
+    "Great" : {
+      "comment" : "Wake-up feeling, 5 of 5",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отлично"
+          }
+        }
+      }
+    },
+    "Hearing a sound" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Слышен звук"
+          }
+        }
+      }
+    },
+    "Hearing something…" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Что-то слышно…"
+          }
+        }
+      }
+    },
+    "High" : {
+      "comment" : "Sensitivity",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Высокая"
+          }
+        }
+      }
+    },
+    "Hold to stop" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Удерживайте для остановки"
+          }
+        }
+      }
+    },
+    "Hour" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Час"
+          }
+        }
+      }
+    },
+    "How did you feel when you woke up?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Как вы себя чувствовали после пробуждения?"
+          }
+        }
+      }
+    },
+    "How often, hour by hour" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Как часто, по часам"
+          }
+        }
+      }
+    },
+    "Humidifier" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Увлажнитель"
+          }
+        }
+      }
+    },
+    "Keep screen on" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не выключать экран"
+          }
+        }
+      }
+    },
+    "Keep the phone charging. A night uses roughly 10 to 20 percent of the battery." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Держите телефон на зарядке. За ночь расходуется примерно 10–20 процентов батареи."
+          }
+        }
+      }
+    },
+    "Last night" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Прошлая ночь"
+          }
+        }
+      }
+    },
+    "Last: %@ at %@" : {
+      "comment" : "Last sound heard, for example: Last: Snoring at 2:13 AM",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Последний: %1$@ в %2$@"
+          }
+        }
+      }
+    },
+    "Late meal" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поздний ужин"
+          }
+        }
+      }
+    },
+    "Listening" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Слушаю"
+          }
+        }
+      }
+    },
+    "Listening for %@" : {
+      "comment" : "How long listening has been going, for example: Listening for 2h 17m",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Слушаю уже %@"
+          }
+        }
+      }
+    },
+    "Listening was paused %lld× by other apps or calls (%@ total)." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Прослушивание прерывалось другими приложениями или звонками: %1$lld× (всего %2$@)."
+          }
+        }
+      }
+    },
+    "Longest clip" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Макс. длина записи"
+          }
+        }
+      }
+    },
+    "Loud" : {
+      "comment" : "Snore score level",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сильный"
+          }
+        }
+      }
+    },
+    "Loudest: %@ at %@, +%lld dB" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Самый громкий: %1$@ в %2$@, +%3$lld дБ"
+          }
+        }
+      }
+    },
+    "Loudness each minute above the room's background, colored by the sound heard most." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Громкость каждой минуты относительно фона комнаты. Цвет показывает звук, который был слышен чаще всего."
+          }
+        }
+      }
+    },
+    "Low" : {
+      "comment" : "Sensitivity",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Низкая"
+          }
+        }
+      }
+    },
+    "Medium" : {
+      "comment" : "Sensitivity",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Средняя"
+          }
+        }
+      }
+    },
+    "Microphone access needed" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нужен доступ к микрофону"
+          }
+        }
+      }
+    },
+    "Mild" : {
+      "comment" : "Snore score level",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Слабый"
+          }
+        }
+      }
+    },
+    "Moderate" : {
+      "comment" : "Snore score level",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Умеренный"
+          }
+        }
+      }
+    },
+    "More actions" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Другие действия"
+          }
+        }
+      }
+    },
+    "More nights give a more reliable comparison." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чем больше ночей, тем надёжнее сравнение."
+          }
+        }
+      }
+    },
+    "Mouth tape" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пластырь на рот"
+          }
+        }
+      }
+    },
+    "Mouthguard" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Капа"
+          }
+        }
+      }
+    },
+    "Nasal strip" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Носовой пластырь"
+          }
+        }
+      }
+    },
+    "Never" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Никогда"
+          }
+        }
+      }
+    },
+    "Next" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Далее"
+          }
+        }
+      }
+    },
+    "Next (%lld)" : {
+      "comment" : "Skip to the next clip; the number is how many are left",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Далее (%lld)"
+          }
+        }
+      }
+    },
+    "Night" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ночь"
+          }
+        }
+      }
+    },
+    "Night not found" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ночь не найдена"
+          }
+        }
+      }
+    },
+    "Nights" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ночи"
+          }
+        }
+      }
+    },
+    "No change" : {
+      "comment" : "Factor made no difference to the Snore Score",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Без изменений"
+          }
+        }
+      }
+    },
+    "No clip saved" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запись не сохранена"
+          }
+        }
+      }
+    },
+    "No events yet." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пока нет событий."
+          }
+        }
+      }
+    },
+    "No microphone input is available." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Микрофон недоступен."
+          }
+        }
+      }
+    },
+    "No nights yet" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пока нет ночей"
+          }
+        }
+      }
+    },
+    "No sounds detected" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Звуков не обнаружено"
+          }
+        }
+      }
+    },
+    "No sounds detected in this period." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "За этот период звуков не обнаружено."
+          }
+        }
+      }
+    },
+    "No sounds match this filter." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нет звуков, подходящих под фильтр."
+          }
+        }
+      }
+    },
+    "No sounds were detected. A quiet night!" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Звуков не обнаружено. Тихая ночь!"
+          }
+        }
+      }
+    },
+    "No sounds yet." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пока нет звуков."
+          }
+        }
+      }
+    },
+    "No trends yet" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пока нет трендов"
+          }
+        }
+      }
+    },
+    "Noise" : {
+      "comment" : "Short label under an icon",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Шум"
+          }
+        }
+      }
+    },
+    "Not enough data yet." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пока недостаточно данных."
+          }
+        }
+      }
+    },
+    "Not now" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Не сейчас"
+          }
+        }
+      }
+    },
+    "Nothing heard yet." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пока ничего не слышно."
+          }
+        }
+      }
+    },
+    "OK" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ОК"
+          }
+        }
+      }
+    },
+    "Okay" : {
+      "comment" : "Wake-up feeling, 3 of 5",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Нормально"
+          }
+        }
+      }
+    },
+    "Oldest first" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сначала ранние"
+          }
+        }
+      }
+    },
+    "Only clear, loud sounds. Fewer false alarms, may miss quiet whispers." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Только чёткие и громкие звуки. Меньше ложных срабатываний, но тихий шёпот можно пропустить."
+          }
+        }
+      }
+    },
+    "Open Settings" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Открыть Настройки"
+          }
+        }
+      }
+    },
+    "Other noise" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Другие звуки"
+          }
+        }
+      }
+    },
+    "Pause" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Пауза"
+          }
+        }
+      }
+    },
+    "Paused by another app. Open Sonniher to resume." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приостановлено другим приложением. Откройте Sonniher, чтобы продолжить."
+          }
+        }
+      }
+    },
+    "Place it within an arm's length of your head, bottom edge (microphone) facing you." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Положите его на расстоянии вытянутой руки от головы, нижним краем (микрофоном) к себе."
+          }
+        }
+      }
+    },
+    "Play %@ at %@" : {
+      "comment" : "Play Snoring at 2:13 AM",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Воспроизвести: %1$@ в %2$@"
+          }
+        }
+      }
+    },
+    "Play all %lld clips" : {
+      "localizations" : {
+        "en" : {
+          "variations" : {
+            "plural" : {
+              "one" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Play %lld clip"
+                }
+              },
+              "other" : {
+                "stringUnit" : {
+                  "state" : "translated",
+                  "value" : "Play all %lld clips"
+                }
+              }
+            }
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Прослушать все записи (%lld)"
+          }
+        }
+      }
+    },
+    "Plug in your phone and put it on the nightstand, within an arm's length of your head, with the bottom edge (the microphone) facing you. Tap Start, then lock the phone. Hold the stop button when you wake up." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поставьте телефон на зарядку и положите на тумбочку на расстоянии вытянутой руки от головы, нижним краем (микрофоном) к себе. Нажмите «Начать», затем заблокируйте телефон. Проснувшись, удерживайте кнопку остановки."
+          }
+        }
+      }
+    },
+    "Plug in your phone, put it near your pillow and tap start. Sonniher saves a clip whenever it hears snoring, talking or other sounds." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поставьте телефон на зарядку, положите рядом с подушкой и нажмите «Начать». Sonniher сохранит запись, когда услышит храп, речь или другие звуки."
+          }
+        }
+      }
+    },
+    "Poor" : {
+      "comment" : "Wake-up feeling, 2 of 5",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Плохо"
+          }
+        }
+      }
+    },
+    "Private by design" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Приватность прежде всего"
+          }
+        }
+      }
+    },
+    "Quiet" : {
+      "comment" : "Snore score level, and the level meter when nothing is heard",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тихо"
+          }
+        }
+      }
+    },
+    "Range" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Период"
+          }
+        }
+      }
+    },
+    "Ready for bed?" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Готовы ко сну?"
+          }
+        }
+      }
+    },
+    "Recording" : {
+      "comment" : "Badge on a night that is still being recorded",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Идёт запись"
+          }
+        }
+      }
+    },
+    "Relabeled" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Метка изменена"
+          }
+        }
+      }
+    },
+    "Remedies" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Средства"
+          }
+        }
+      }
+    },
+    "Remove from favorites" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Убрать из избранного"
+          }
+        }
+      }
+    },
+    "Right away" : {
+      "comment" : "Start detecting right away",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сразу"
+          }
+        }
+      }
+    },
+    "Save clips for" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сохранять записи"
+          }
+        }
+      }
+    },
+    "Score" : {
+      "comment" : "Chart axis: Snore Score",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Индекс"
+          }
+        }
+      }
+    },
+    "Sensitivity" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Чувствительность"
+          }
+        }
+      }
+    },
+    "Set up for the night" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Подготовка ко сну"
+          }
+        }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Настройки"
+          }
+        }
+      }
+    },
+    "Share clip" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Поделиться записью"
+          }
+        }
+      }
+    },
+    "Show" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать"
+          }
+        }
+      }
+    },
+    "Show welcome tips again" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показать приветствие снова"
+          }
+        }
+      }
+    },
+    "Shows all sounds" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показывает все звуки"
+          }
+        }
+      }
+    },
+    "Shows only %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Показывает только: %@"
+          }
+        }
+      }
+    },
+    "Side sleeping" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сон на боку"
+          }
+        }
+      }
+    },
+    "Sleep aid" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Снотворное"
+          }
+        }
+      }
+    },
+    "Sleep talk" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Речь во сне"
+          }
+        }
+      }
+    },
+    "Snore" : {
+      "comment" : "Short label under an icon",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Храп"
+          }
+        }
+      }
+    },
+    "Snore Score" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Индекс храпа"
+          }
+        }
+      }
+    },
+    "Snore score %lld out of 100" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Индекс храпа: %lld из 100"
+          }
+        }
+      }
+    },
+    "Snoring" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Храп"
+          }
+        }
+      }
+    },
+    "Snoring %@ (%@ of listening time)" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Храп %1$@ (%2$@ времени прослушивания)"
+          }
+        }
+      }
+    },
+    "Sonniher events" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "События Sonniher"
+          }
+        }
+      }
+    },
+    "Sonniher listens while you sleep and saves a short clip whenever it hears snoring, sleep talking, coughing or other sounds. In the morning you'll see when each sound happened, how often, and you can play it back." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonniher слушает, пока вы спите, и сохраняет короткую запись каждый раз, когда слышит храп, речь во сне, кашель или другие звуки. Утром вы увидите, когда и как часто звучал каждый звук, и сможете его прослушать."
+          }
+        }
+      }
+    },
+    "Sonniher needs microphone access to hear sounds at night. You can turn it on in Settings." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonniher нужен доступ к микрофону, чтобы слышать звуки ночью. Его можно включить в Настройках."
+          }
+        }
+      }
+    },
+    "Sonniher needs the microphone to hear snoring and sleep talking. Audio stays on your iPhone." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonniher нужен микрофон, чтобы слышать храп и речь во сне. Звук остаётся на вашем iPhone."
+          }
+        }
+      }
+    },
+    "Sonniher recognizes sounds on your iPhone with Apple's built-in sound analysis. Recordings never leave your phone unless you share them. Sonniher is not a medical device and can't diagnose sleep apnea or other conditions. If you're worried about your snoring or breathing at night, talk to a doctor." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sonniher распознаёт звуки на вашем iPhone с помощью встроенного анализа звука Apple. Записи не покидают телефон, если вы сами ими не поделитесь. Sonniher не является медицинским устройством и не может диагностировать апноэ сна или другие заболевания. Если вас беспокоит храп или дыхание во сне, обратитесь к врачу."
+          }
+        }
+      }
+    },
+    "Sound" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Звук"
+          }
+        }
+      }
+    },
+    "Sound starts at %@" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Звук начинается с %@"
+          }
+        }
+      }
+    },
+    "Sounds are recognized on your iPhone with Apple's built-in sound analysis. Nothing is uploaded. Only short clips around each sound are kept, never the whole night." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Звуки распознаются прямо на iPhone встроенным анализом звука Apple. Ничего не загружается в интернет. Сохраняются только короткие записи вокруг каждого звука, а не вся ночь."
+          }
+        }
+      }
+    },
+    "Sounds per night" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Звуки за ночь"
+          }
+        }
+      }
+    },
+    "Sounds with clips turned off are still counted and shown, just without audio. Long snoring episodes keep being counted after the clip ends." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Звуки без записи всё равно учитываются и показываются, только без аудио. Долгий храп учитывается и после окончания записи."
+          }
+        }
+      }
+    },
+    "Space used" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Занято"
+          }
+        }
+      }
+    },
+    "Start detecting" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Начать распознавание"
+          }
+        }
+      }
+    },
+    "Start tracking" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Начать отслеживание"
+          }
+        }
+      }
+    },
+    "Start tracking tonight. Your nights and their sounds will show up here." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Начните отслеживание сегодня. Здесь появятся ваши ночи и их звуки."
+          }
+        }
+      }
+    },
+    "Still recording" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запись ещё идёт"
+          }
+        }
+      }
+    },
+    "Stop automatically" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Остановить автоматически"
+          }
+        }
+      }
+    },
+    "Stop tracking" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Остановить отслеживание"
+          }
+        }
+      }
+    },
+    "Storage" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Хранилище"
+          }
+        }
+      }
+    },
+    "Stressed" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Стресс"
+          }
+        }
+      }
+    },
+    "Stuffy nose" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Заложенный нос"
+          }
+        }
+      }
+    },
+    "Tag factors and remedies to see in Trends how they change your snoring." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отмечайте факторы и средства, чтобы в Трендах увидеть, как они влияют на храп."
+          }
+        }
+      }
+    },
+    "Tag nights with factors like alcohol or a nasal strip on the Tonight screen. Once you have nights with and without a tag, you'll see how it changes your Snore Score." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отмечайте на экране «Сегодня» факторы вроде алкоголя или носового пластыря. Когда накопятся ночи с отметкой и без неё, вы увидите, как она влияет на индекс храпа."
+          }
+        }
+      }
+    },
+    "Talk" : {
+      "comment" : "Short label under an icon",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Речь"
+          }
+        }
+      }
+    },
+    "Tap to wake" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Коснитесь, чтобы включить"
+          }
+        }
+      }
+    },
+    "The clip and its entry are removed from this night." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Запись и событие будут удалены из этой ночи."
+          }
+        }
+      }
+    },
+    "This can't be undone." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Это действие нельзя отменить."
+          }
+        }
+      }
+    },
+    "This night ended unexpectedly (the app was closed). Data up to %@ was saved." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Эта ночь прервалась неожиданно (приложение было закрыто). Данные до %@ сохранены."
+          }
+        }
+      }
+    },
+    "Through the night" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "В течение ночи"
+          }
+        }
+      }
+    },
+    "Time" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Время"
+          }
+        }
+      }
+    },
+    "Tonight" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сегодня"
+          }
+        }
+      }
+    },
+    "Track a few nights to see how your snoring and sleep sounds change." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Отследите несколько ночей, чтобы увидеть, как меняются храп и звуки во сне."
+          }
+        }
+      }
+    },
+    "Trends" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Тренды"
+          }
+        }
+      }
+    },
+    "Turn off white noise or move it away from the phone." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Выключите белый шум или уберите его источник подальше от телефона."
+          }
+        }
+      }
+    },
+    "Turn on a Sleep Focus so notifications don't interrupt listening." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Включите фокусирование «Сон», чтобы уведомления не прерывали прослушивание."
+          }
+        }
+      }
+    },
+    "Version" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Версия"
+          }
+        }
+      }
+    },
+    "Very tired" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Сильная усталость"
+          }
+        }
+      }
+    },
+    "Welcome to Sonniher" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Добро пожаловать в Sonniher"
+          }
+        }
+      }
+    },
+    "When it happened" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Когда это было"
+          }
+        }
+      }
+    },
+    "You can lock your phone. Sonniher keeps listening." : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Можно заблокировать телефон. Sonniher продолжит слушать."
+          }
+        }
+      }
+    },
+    "Your notes" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ваши заметки"
+          }
+        }
+      }
+    },
+    "dB" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "дБ"
+          }
+        }
+      }
+    },
+    "dB above room" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "дБ над фоном"
+          }
+        }
+      }
+    },
+    "score" : {
+      "comment" : "Small label under the Snore Score number",
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "из 100"
+          }
+        }
+      }
+    },
+    "· detection after %lld min" : {
+      "localizations" : {
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "· распознавание через %lld мин"
+          }
+        }
+      }
+    }
+  },
+  "version" : "1.0"
+}

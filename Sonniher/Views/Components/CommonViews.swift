@@ -31,11 +31,11 @@ struct ScoreRing: View {
                 )
                 .rotationEffect(.degrees(-90))
             VStack(spacing: 0) {
-                Text("\(score)")
+                Text(score, format: .number)
                     .font(.system(size: size * 0.32, weight: .bold, design: .rounded))
                     .monospacedDigit()
                 if showsLabel {
-                    Text("score")
+                    Text("score", comment: "Small label under the Snore Score number")
                         .font(.system(size: size * 0.12, weight: .medium))
                         .foregroundStyle(.secondary)
                 }
@@ -105,6 +105,7 @@ struct FactorChip: View {
         }
         .buttonStyle(.plain)
         .accessibilityAddTraits(selected ? .isSelected : [])
+        .accessibilityIdentifier("factor-\(factor.id)")
     }
 }
 
@@ -119,7 +120,7 @@ struct FactorPicker: View {
         }
     }
 
-    private func group(title: String, kind: SleepFactor.Kind) -> some View {
+    private func group(title: LocalizedStringKey, kind: SleepFactor.Kind) -> some View {
         VStack(alignment: .leading, spacing: 8) {
             Text(title)
                 .font(.caption.weight(.semibold))
@@ -164,7 +165,7 @@ struct NightSummaryRow: View {
                             .accessibilityLabel("Ended unexpectedly")
                     }
                 }
-                Text("\(Format.timeRange(session)) · \(Format.duration(session.duration))")
+                Text(verbatim: "\(Format.timeRange(session)) · \(Format.duration(session.duration))")
                     .font(.caption)
                     .foregroundStyle(.secondary)
                 HStack(spacing: 10) {
@@ -173,14 +174,14 @@ struct NightSummaryRow: View {
                         if count > 0 {
                             HStack(spacing: 3) {
                                 Image(systemName: category.systemImage)
-                                Text("\(count)")
+                                Text(count, format: .number)
                                     .monospacedDigit()
                             }
                             .font(.caption2.weight(.semibold))
                             .foregroundStyle(category.color)
                             .fixedSize()
                             .accessibilityElement(children: .ignore)
-                            .accessibilityLabel("\(count) \(category.title)")
+                            .accessibilityLabel(Text(verbatim: "\(category.title): \(count)"))
                         }
                     }
                     if session.events.isEmpty && !session.isActive {
@@ -214,6 +215,10 @@ struct HoldToStopButton: View {
                     .font(.title2)
                 Text("Hold to stop")
                     .font(.caption)
+                    .multilineTextAlignment(.center)
+                    .lineLimit(2)
+                    .minimumScaleFactor(0.8)
+                    .padding(.horizontal, 10)
             }
             .foregroundStyle(.white.opacity(0.85))
         }
@@ -250,6 +255,6 @@ struct LevelMeterView: View {
         }
         .frame(height: 10)
         .accessibilityElement(children: .ignore)
-        .accessibilityLabel(hearing ? "Hearing a sound" : "Quiet")
+        .accessibilityLabel(hearing ? Text("Hearing a sound") : Text("Quiet", comment: "Nothing heard right now"))
     }
 }

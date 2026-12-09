@@ -37,7 +37,7 @@ struct RecordingView: View {
                 if let last = recorder.lastEvent {
                     HStack(spacing: 8) {
                         CategoryIcon(category: last.category, size: 24)
-                        Text("Last: \(last.category.title) at \(Format.clock(last.start))")
+                        Text("Last: \(last.category.title) at \(Format.clock(last.start))", comment: "Last sound heard, for example: Last: Snoring at 2:13 AM")
                             .font(.footnote)
                             .foregroundStyle(.secondary)
                     }
@@ -48,6 +48,7 @@ struct RecordingView: View {
                 HoldToStopButton {
                     recorder.stop()
                 }
+                .accessibilityIdentifier("stop-button")
 
                 HStack(spacing: 20) {
                     Button {
@@ -100,7 +101,7 @@ struct RecordingView: View {
         }
     }
 
-    private func pill(text: String, color: Color, icon: String) -> some View {
+    private func pill(text: LocalizedStringKey, color: Color, icon: String) -> some View {
         Label(text, systemImage: icon)
             .font(.footnote.weight(.semibold))
             .foregroundStyle(color)
@@ -115,7 +116,7 @@ struct RecordingView: View {
             ForEach(SoundCategory.allCases) { category in
                 VStack(spacing: 6) {
                     CategoryIcon(category: category, size: 34)
-                    Text("\(recorder.session?.count(of: category) ?? 0)")
+                    Text(recorder.session?.count(of: category) ?? 0, format: .number)
                         .font(.title3.weight(.semibold).monospacedDigit())
                     Text(category.shortTitle)
                         .font(.caption2)
@@ -123,7 +124,7 @@ struct RecordingView: View {
                 }
                 .frame(maxWidth: .infinity)
                 .accessibilityElement(children: .ignore)
-                .accessibilityLabel("\(recorder.session?.count(of: category) ?? 0) \(category.title)")
+                .accessibilityLabel(Text(verbatim: "\(category.title): \(recorder.session?.count(of: category) ?? 0)"))
             }
         }
     }

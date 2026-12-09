@@ -5,8 +5,20 @@ import Foundation
 /// Sample nights for screenshots and UI tests. Launch with `-SonniherDemo` (and `-SonniherDemoRecording`
 /// to open the recording screen). Only compiled into Debug builds.
 enum DemoData {
-    static var isEnabled: Bool { ProcessInfo.processInfo.arguments.contains("-SonniherDemo") }
-    static var showsRecording: Bool { ProcessInfo.processInfo.arguments.contains("-SonniherDemoRecording") }
+    static var isEnabled: Bool { arguments.contains("-SonniherDemo") }
+    static var showsRecording: Bool { arguments.contains("-SonniherDemoRecording") }
+    private static var arguments: [String] { ProcessInfo.processInfo.arguments }
+
+    /// Demo launches start from default settings and skip onboarding, so UI tests always see the same app.
+    /// `-SonniherKeepSettings` keeps the settings of the previous launch; `-SonniherShowOnboarding` shows onboarding.
+    static func prepareDefaults() {
+        guard isEnabled else { return }
+        let defaults = UserDefaults.standard
+        if !arguments.contains("-SonniherKeepSettings") {
+            defaults.removeObject(forKey: SettingsStore.defaultsKey)
+        }
+        defaults.set(!arguments.contains("-SonniherShowOnboarding"), forKey: "sonniher.onboarded")
+    }
 
     @MainActor
     static func makeStore() -> SessionStore {
@@ -22,7 +34,7 @@ enum DemoData {
             let factors = demoFactors(daysAgo: daysAgo)
             var night = makeNight(start: start, factors: factors, rng: &rng)
             if daysAgo == 1 {
-                night.note = "Dreamt about a train. Woke up once around 3."
+                night.note = String(localized: "Dreamt about a train. Woke up once around 3.", comment: "Sample note in demo data")
                 night.wakeRating = 4
                 writeClips(for: &night, in: (try? store.prepareDirectory(for: night.id)) ?? root, rng: &rng)
             }

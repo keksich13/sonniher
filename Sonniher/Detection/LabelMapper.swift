@@ -29,11 +29,16 @@ enum LabelMapper {
         category == .breathing ? 0.1 : 0
     }
 
+    /// "dog_bark" -> "Dog bark" (or "Лай собаки" in Russian). Names come from the SoundNames string table;
+    /// classes missing there fall back to a readable form of the identifier.
+    static func displayName(for identifier: String, bundle: Bundle = .main) -> String {
+        bundle.localizedString(forKey: identifier, value: readableName(for: identifier), table: "SoundNames")
+    }
+
     /// "dog_bark" -> "Dog bark"
-    static func displayName(for identifier: String) -> String {
-        if identifier == loudNoiseLabel { return "Loud noise" }
+    static func readableName(for identifier: String) -> String {
         let words = identifier.replacingOccurrences(of: "_", with: " ")
-        guard let first = words.first else { return "Sound" }
+        guard let first = words.first else { return identifier }
         return first.uppercased() + words.dropFirst()
     }
 

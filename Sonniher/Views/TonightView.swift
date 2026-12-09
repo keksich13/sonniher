@@ -57,9 +57,9 @@ struct TonightView: View {
     private var greeting: String {
         let hour = Calendar.current.component(.hour, from: Date())
         switch hour {
-        case 5..<12: return "Good morning"
-        case 12..<18: return "Good afternoon"
-        default: return "Good night"
+        case 5..<12: return String(localized: "Good morning")
+        case 12..<18: return String(localized: "Good afternoon")
+        default: return String(localized: "Good night")
         }
     }
 
@@ -82,7 +82,7 @@ struct TonightView: View {
                 Spacer()
                 Picker("Start detecting", selection: $startDelay) {
                     ForEach(Self.delayOptions, id: \.self) { minutes in
-                        Text(minutes == 0 ? "Right away" : "After \(minutes) min").tag(minutes)
+                        StartDelayLabel.text(minutes).tag(minutes)
                     }
                 }
                 .pickerStyle(.menu)
@@ -106,6 +106,7 @@ struct TonightView: View {
             .controlSize(.large)
             .buttonBorderShape(.capsule)
             .disabled(starting)
+            .accessibilityIdentifier("start-button")
         }
         .card()
     }
@@ -144,7 +145,7 @@ struct TonightView: View {
         VStack(alignment: .leading, spacing: 10) {
             Text("For the best results")
                 .font(.headline)
-            tip("bolt.fill", "Keep the phone charging. A night uses roughly 10 to 20% battery.")
+            tip("bolt.fill", "Keep the phone charging. A night uses roughly 10 to 20 percent of the battery.")
             tip("iphone", "Place it within an arm's length of your head, bottom edge (microphone) facing you.")
             tip("speaker.slash.fill", "Turn off white noise or move it away from the phone.")
             tip("moon.fill", "Turn on a Sleep Focus so notifications don't interrupt listening.")
@@ -152,7 +153,7 @@ struct TonightView: View {
         .card()
     }
 
-    private func tip(_ icon: String, _ text: String) -> some View {
+    private func tip(_ icon: String, _ text: LocalizedStringKey) -> some View {
         HStack(alignment: .firstTextBaseline, spacing: 10) {
             Image(systemName: icon)
                 .frame(width: 20)
@@ -180,5 +181,12 @@ struct TonightView: View {
                 errorMessage = error.localizedDescription
             }
         }
+    }
+}
+
+/// "Right away" or "After 20 min", used by the start-delay pickers.
+enum StartDelayLabel {
+    static func text(_ minutes: Int) -> Text {
+        minutes == 0 ? Text("Right away") : Text("After \(minutes) min")
     }
 }

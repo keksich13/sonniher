@@ -56,6 +56,13 @@ Status: [x] done, [ ] to do. "Done" means built, unit tested and checked in the 
 - [x] Setup guide: [docs/TESTFLIGHT.md](docs/TESTFLIGHT.md)
 - [ ] First build processed in TestFlight (needs Apple Developer account secrets, see guide)
 
+## Milestone 8b: Russian and testing
+- [x] Russian translation of every screen, the microphone prompt and all 303 sound names; the app follows the iPhone's language
+- [x] CI check that fails when a string has no Russian translation
+- [x] End-to-end detection tests: synthesized speech, knocks and a quiet room run through the real classifier, detector and clip writer
+- [x] Storage, formatting and localization unit tests
+- [x] UI flow tests (onboarding, start and stop, report actions, notes, settings, history, trends, export) and screenshots in both languages
+
 ## Milestone 9: Real-device validation
 - [ ] First full night on an iPhone via TestFlight: check battery use, that listening survives locking, and label accuracy
 - [ ] Tune sensitivity thresholds and hold times from real clips

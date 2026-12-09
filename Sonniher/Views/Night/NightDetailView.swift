@@ -120,7 +120,7 @@ struct ScoreCard: View {
                     .textCase(.uppercase)
                 Text(SnoreScore.describe(night.snoreScore))
                     .font(.title2.weight(.bold))
-                Text("Snoring \(Format.minutes(snoring)) (\(Int((share * 100).rounded()))% of listening time)")
+                Text("Snoring \(Format.minutes(snoring)) (\(Format.percent(share)) of listening time)")
                     .font(.subheadline)
                     .foregroundStyle(.secondary)
                 if let loudest = night.events.max(by: { $0.peakLevel < $1.peakLevel }) {
@@ -151,7 +151,7 @@ struct CategorySummaryGrid: View {
                 } label: {
                     VStack(alignment: .leading, spacing: 6) {
                         CategoryIcon(category: category, size: 30)
-                        Text("\(night.count(of: category))")
+                        Text(night.count(of: category), format: .number)
                             .font(.title2.weight(.bold).monospacedDigit())
                         Text(category.title)
                             .font(.caption)
@@ -168,8 +168,10 @@ struct CategorySummaryGrid: View {
                     .overlay(RoundedRectangle(cornerRadius: 16, style: .continuous).stroke(selected ? category.color : Color.clear, lineWidth: 1))
                 }
                 .buttonStyle(.plain)
-                .accessibilityLabel("\(night.count(of: category)) \(category.title), \(Format.minutes(heardSeconds(category)))")
-                .accessibilityHint(selected ? "Shows all sounds" : "Shows only \(category.title)")
+                .accessibilityLabel(Text(verbatim: "\(category.title): \(night.count(of: category)), \(Format.minutes(heardSeconds(category)))"))
+                .accessibilityHint(selected ? Text("Shows all sounds") : Text("Shows only \(category.title)"))
+                .accessibilityAddTraits(selected ? .isSelected : [])
+                .accessibilityIdentifier("tile-\(category.rawValue)")
             }
         }
     }
@@ -244,7 +246,7 @@ struct EventMapCard: View {
             Text("When it happened")
                 .font(.headline)
             if night.events.isEmpty {
-                Text(night.isActive ? "Nothing heard yet." : "No sounds were detected. A quiet night!")
+                (night.isActive ? Text("Nothing heard yet.") : Text("No sounds were detected. A quiet night!"))
                     .font(.footnote)
                     .foregroundStyle(.tertiary)
                     .frame(maxWidth: .infinity, minHeight: 60)

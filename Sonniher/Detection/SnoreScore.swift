@@ -23,11 +23,11 @@ enum SnoreScore {
 
     static func describe(_ score: Int) -> String {
         switch score {
-        case 0: return "Quiet"
-        case 1..<10: return "Mild"
-        case 10..<25: return "Moderate"
-        case 25..<50: return "Loud"
-        default: return "Epic"
+        case 0: return String(localized: "Quiet", comment: "Snore score level")
+        case 1..<10: return String(localized: "Mild", comment: "Snore score level")
+        case 10..<25: return String(localized: "Moderate", comment: "Snore score level")
+        case 25..<50: return String(localized: "Loud", comment: "Snore score level")
+        default: return String(localized: "Epic", comment: "Snore score level")
         }
     }
 }

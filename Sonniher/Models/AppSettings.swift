@@ -7,17 +7,17 @@ enum Sensitivity: String, Codable, CaseIterable, Identifiable {
 
     var title: String {
         switch self {
-        case .low: return "Low"
-        case .medium: return "Medium"
-        case .high: return "High"
+        case .low: return String(localized: "Low", comment: "Sensitivity")
+        case .medium: return String(localized: "Medium", comment: "Sensitivity")
+        case .high: return String(localized: "High", comment: "Sensitivity")
         }
     }
 
     var explanation: String {
         switch self {
-        case .low: return "Only clear, loud sounds. Fewer false alarms, may miss quiet whispers."
-        case .medium: return "Balanced for most bedrooms."
-        case .high: return "Catches quiet sounds too. Best when the phone is far from the bed."
+        case .low: return String(localized: "Only clear, loud sounds. Fewer false alarms, may miss quiet whispers.")
+        case .medium: return String(localized: "Balanced for most bedrooms.")
+        case .high: return String(localized: "Catches quiet sounds too. Best when the phone is far from the bed.")
         }
     }
 
@@ -66,7 +66,7 @@ struct AppSettings: Codable, Equatable {
 
 @MainActor
 final class SettingsStore: ObservableObject {
-    private static let key = "sonniher.settings.v1"
+    nonisolated static let defaultsKey = "sonniher.settings.v1"
     private let defaults: UserDefaults
 
     @Published var settings: AppSettings {
@@ -75,7 +75,7 @@ final class SettingsStore: ObservableObject {
 
     init(defaults: UserDefaults = .standard) {
         self.defaults = defaults
-        if let data = defaults.data(forKey: Self.key),
+        if let data = defaults.data(forKey: Self.defaultsKey),
            let decoded = try? JSONDecoder().decode(AppSettings.self, from: data) {
             settings = decoded
         } else {
@@ -85,7 +85,7 @@ final class SettingsStore: ObservableObject {
 
     private func save() {
         if let data = try? JSONEncoder().encode(settings) {
-            defaults.set(data, forKey: Self.key)
+            defaults.set(data, forKey: Self.defaultsKey)
         }
     }
 }

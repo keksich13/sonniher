@@ -14,6 +14,7 @@ Everything runs on the phone with Apple's on-device sound analysis. Nothing is u
 - **History and trends**: every night with key stats, Snore Score and sounds per night over time.
 - **Factors and remedies**: tag a night (alcohol, stuffy nose, nasal strip, mouthguard...) and see how each one changes your Snore Score.
 - **Settings**: sensitivity, start delay, auto-stop, keep screen on, auto-delete old clips, CSV export.
+- **English and Russian**: the app follows the iPhone's language, including the names of all 303 sounds Apple's classifier knows.
 
 ## Screenshots
 
@@ -21,7 +22,8 @@ CI takes fresh screenshots with demo data on every push to `main` and publishes 
 
 | Tonight | Morning report | Clips | Trends | Listening |
 |---|---|---|---|---|
-| ![Tonight](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/01-tonight.png) | ![Report](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/04-report.png) | ![Clips](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/07-clips.png) | ![Trends](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/10-trends-factors.png) | ![Listening](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/12-recording.png) |
+| ![Tonight](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/en-01-tonight.png) | ![Report](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/en-04-report.png) | ![Clips](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/en-07-clips.png) | ![Trends](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/en-10-trends-factors.png) | ![Listening](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/en-13-recording.png) |
+| ![Tonight](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/ru-01-tonight.png) | ![Report](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/ru-04-report.png) | ![Clips](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/ru-07-clips.png) | ![Trends](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/ru-10-trends-factors.png) | ![Listening](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/ru-13-recording.png) |
 
 See [ROADMAP.md](ROADMAP.md) for what's done and what's next, and [docs/RESEARCH.md](docs/RESEARCH.md) for the market research behind it.
 
@@ -35,7 +37,8 @@ Sonniher/
   Models/       Night, event and settings models
   Storage/      JSON + clip storage, CSV export
   Views/        SwiftUI screens
-SonniherTests/  Unit tests
+SonniherTests/  Unit tests, including end-to-end detection tests with synthesized audio
+SonniherUITests/ UI flow tests and screenshots in English and Russian
 project.yml     XcodeGen project definition
 ```
 

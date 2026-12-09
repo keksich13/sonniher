@@ -1,25 +1,36 @@
 import XCTest
 
-/// Walks through the app with demo data and saves screenshots as test attachments.
-/// CI exports them as the `screenshots` artifact.
-final class ScreenshotTests: XCTestCase {
+/// Walks through the app with demo data and saves screenshots as test attachments, in English.
+/// `RussianScreenshotTests` repeats every test in Russian. CI publishes the images to the `ci-screenshots` branch.
+/// Elements are found by accessibility identifier or position, never by English text, so both languages work.
+class ScreenshotTests: XCTestCase {
+    /// The app's language for this run.
+    class var language: String { "en" }
+    class var region: String { "en_US" }
+
     override func setUp() {
         continueAfterFailure = true
     }
 
-    func testMainScreens() {
+    func makeApp(_ arguments: [String] = []) -> XCUIApplication {
         let app = XCUIApplication()
-        app.launchArguments = ["-SonniherDemo"]
+        app.launchArguments = ["-SonniherDemo", "-AppleLanguages", "(\(Self.language))", "-AppleLocale", Self.region] + arguments
+        return app
+    }
+
+    func testMainScreens() {
+        let app = makeApp()
         app.launch()
 
-        XCTAssertTrue(app.tabBars.buttons["Tonight"].waitForExistence(timeout: 20))
+        XCTAssertTrue(app.buttons["start-button"].waitForExistence(timeout: 20))
+        checkLanguage(app)
         pause()
         snap("01-tonight")
         app.swipeUp()
         pause()
         snap("02-tonight-factors")
 
-        app.tabBars.buttons["Nights"].tap()
+        tab(1, in: app)
         pause()
         snap("03-nights")
 
@@ -38,10 +49,10 @@ final class ScreenshotTests: XCTestCase {
             snap("06-report-hourly")
             app.swipeUp()
             pause()
-            let play = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Play Sleep talk'")).firstMatch
+            let play = app.buttons["play-clip-talking"].firstMatch
             if play.waitForExistence(timeout: 5) {
                 play.tap()
-                XCTAssertTrue(app.buttons["Pause"].waitForExistence(timeout: 5), "Tapping play should start the clip")
+                XCTAssertTrue(app.buttons["pause-clip"].waitForExistence(timeout: 5), "Tapping play should start the clip")
                 pause(1.5)
             }
             snap("07-clips")
@@ -52,46 +63,92 @@ final class ScreenshotTests: XCTestCase {
             app.navigationBars.buttons.firstMatch.tap()
         }
 
-        app.tabBars.buttons["Trends"].tap()
+        tab(2, in: app)
         pause(2)
         snap("09-trends")
         app.swipeUp()
         pause()
         snap("10-trends-factors")
 
-        app.tabBars.buttons["Settings"].tap()
+        tab(3, in: app)
         pause()
         snap("11-settings")
+        app.swipeUp()
+        pause()
+        snap("12-settings-storage")
     }
 
     func testRecordingScreen() {
-        let app = XCUIApplication()
-        app.launchArguments = ["-SonniherDemo", "-SonniherDemoRecording"]
+        let app = makeApp(["-SonniherDemoRecording"])
         app.launch()
 
-        let stop = app.buttons["Stop tracking"]
+        let stop = app.buttons["stop-button"]
         XCTAssertTrue(stop.waitForExistence(timeout: 20))
         pause(1.5)
-        snap("12-recording")
+        snap("13-recording")
 
         stop.press(forDuration: 1.6)
         XCTAssertTrue(report(in: app).waitForExistence(timeout: 10), "Morning report should open after stopping")
         pause()
-        snap("13-morning-report")
+        snap("14-morning-report")
     }
 
-    private func report(in app: XCUIApplication) -> XCUIElement {
+    func testOnboardingScreens() {
+        let app = makeApp(["-SonniherShowOnboarding"])
+        app.launch()
+
+        let next = app.buttons["onboarding-next"]
+        XCTAssertTrue(next.waitForExistence(timeout: 20))
+        XCTAssertTrue(app.buttons["onboarding-skip"].exists)
+        pause()
+        snap("15-welcome")
+        next.tap()
+        pause()
+        snap("16-privacy")
+        next.tap()
+        pause()
+        snap("17-setup")
+        app.buttons["onboarding-skip"].tap()
+        let gone = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false"), object: next)
+        XCTAssertEqual(XCTWaiter().wait(for: [gone], timeout: 10), .completed, "Not now should close onboarding")
+    }
+
+    // MARK: - Helpers
+
+    /// A few labels that prove the app really runs in the requested language.
+    func checkLanguage(_ app: XCUIApplication) {
+        let expected = Self.language == "ru"
+            ? ["Сегодня", "Ночи", "Тренды", "Настройки"]
+            : ["Tonight", "Nights", "Trends", "Settings"]
+        for (index, title) in expected.enumerated() {
+            XCTAssertEqual(app.tabBars.buttons.element(boundBy: index).label, title)
+        }
+        let start = Self.language == "ru" ? "Начать отслеживание" : "Start tracking"
+        XCTAssertTrue(app.buttons["start-button"].label.contains(start), app.buttons["start-button"].label)
+    }
+
+    func tab(_ index: Int, in app: XCUIApplication) {
+        app.tabBars.buttons.element(boundBy: index).tap()
+    }
+
+    func report(in app: XCUIApplication) -> XCUIElement {
         app.descendants(matching: .any).matching(identifier: "night-report").firstMatch
     }
 
-    private func pause(_ seconds: TimeInterval = 1) {
+    func pause(_ seconds: TimeInterval = 1) {
         Thread.sleep(forTimeInterval: seconds)
     }
 
-    private func snap(_ name: String) {
+    func snap(_ name: String) {
         let attachment = XCTAttachment(screenshot: XCUIScreen.main.screenshot())
-        attachment.name = name
+        attachment.name = "\(Self.language)-\(name)"
         attachment.lifetime = .keepAlways
         add(attachment)
     }
+}
+
+/// Every screenshot test again, with the app in Russian.
+final class RussianScreenshotTests: ScreenshotTests {
+    override class var language: String { "ru" }
+    override class var region: String { "ru_RU" }
 }

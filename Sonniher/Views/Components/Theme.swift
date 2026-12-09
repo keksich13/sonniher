@@ -27,28 +27,37 @@ extension View {
 }
 
 enum Format {
-    /// "7h 12m", "12m", "45s"
-    static func duration(_ interval: TimeInterval) -> String {
-        let total = max(0, Int(interval.rounded()))
-        let hours = total / 3600
-        let minutes = (total % 3600) / 60
-        if hours > 0 { return "\(hours)h \(minutes)m" }
-        if minutes > 0 { return "\(minutes)m" }
-        return "\(total)s"
+    /// "7h 12m", "12m", "45s" (Russian: "7 ч 12 мин", "12 мин", "45 с")
+    static func duration(_ interval: TimeInterval, locale: Locale? = nil) -> String {
+        let total = max(0, interval.rounded())
+        if total >= 60 {
+            let wholeMinutes = total - total.truncatingRemainder(dividingBy: 60)
+            return formatter([.hour, .minute], .abbreviated, locale).string(from: wholeMinutes) ?? ""
+        }
+        return formatter([.second], .abbreviated, locale).string(from: total) ?? ""
     }
 
-    /// "12 s", "4 min"
-    static func shortDuration(_ interval: TimeInterval) -> String {
-        let total = max(0, Int(interval.rounded()))
-        if total < 60 { return "\(total) s" }
-        return "\(Int((Double(total) / 60).rounded())) min"
+    /// "12 sec", "4 min" (Russian: "12 с", "4 мин")
+    static func shortDuration(_ interval: TimeInterval, locale: Locale? = nil) -> String {
+        let total = max(0, interval.rounded())
+        if total < 60 {
+            return formatter([.second], .short, locale).string(from: total) ?? ""
+        }
+        let minutes = (total / 60).rounded() * 60
+        return formatter([.minute], .short, locale).string(from: minutes) ?? ""
     }
 
-    /// "18 min", "<1 min"
-    static func minutes(_ seconds: Double) -> String {
-        if seconds <= 0 { return "0 min" }
-        let minutes = Int((seconds / 60).rounded())
-        return minutes < 1 ? "<1 min" : "\(minutes) min"
+    /// "18 min", "<1 min", "0 min"
+    static func minutes(_ seconds: Double, locale: Locale? = nil) -> String {
+        let minuteFormatter = formatter([.minute], .short, locale)
+        if seconds <= 0 {
+            minuteFormatter.zeroFormattingBehavior = .default
+            defer { minuteFormatter.zeroFormattingBehavior = .dropAll }
+            return minuteFormatter.string(from: 0) ?? "0"
+        }
+        let minutes = (seconds / 60).rounded()
+        if minutes < 1 { return "<" + (minuteFormatter.string(from: 60) ?? "1") }
+        return minuteFormatter.string(from: minutes * 60) ?? ""
     }
 
     static func clock(_ date: Date) -> String {
@@ -67,5 +76,40 @@ enum Format {
 
     static func timeRange(_ night: SleepSession) -> String {
         "\(clock(night.start)) – \(clock(night.effectiveEnd))"
+    }
+
+    static func percent(_ fraction: Double) -> String {
+        fraction.formatted(.percent.precision(.fractionLength(0)))
+    }
+
+    static func decimal(_ value: Double) -> String {
+        value.formatted(.number.precision(.fractionLength(1)))
+    }
+
+    // MARK: - Formatter cache (used on the main thread only)
+
+    private struct FormatterKey: Hashable {
+        let units: UInt
+        let style: Int
+        let locale: String
+    }
+
+    nonisolated(unsafe) private static var cache: [FormatterKey: DateComponentsFormatter] = [:]
+
+    private static func formatter(_ units: NSCalendar.Unit, _ style: DateComponentsFormatter.UnitsStyle,
+                                  _ locale: Locale?) -> DateComponentsFormatter {
+        let resolvedLocale = locale ?? .autoupdatingCurrent
+        let key = FormatterKey(units: units.rawValue, style: style.rawValue, locale: resolvedLocale.identifier)
+        if let cached = cache[key] { return cached }
+        let formatter = DateComponentsFormatter()
+        formatter.allowedUnits = units
+        formatter.unitsStyle = style
+        formatter.zeroFormattingBehavior = .dropAll
+        formatter.maximumUnitCount = 2
+        var calendar = Calendar.current
+        calendar.locale = resolvedLocale
+        formatter.calendar = calendar
+        cache[key] = formatter
+        return formatter
     }
 }

@@ -12,21 +12,21 @@ enum SoundCategory: String, Codable, CaseIterable, Identifiable, Hashable {
 
     var title: String {
         switch self {
-        case .snoring: return "Snoring"
-        case .talking: return "Sleep talk"
-        case .coughing: return "Cough & sneeze"
-        case .breathing: return "Breathing"
-        case .other: return "Other noise"
+        case .snoring: return String(localized: "Snoring")
+        case .talking: return String(localized: "Sleep talk")
+        case .coughing: return String(localized: "Cough & sneeze")
+        case .breathing: return String(localized: "Breathing")
+        case .other: return String(localized: "Other noise")
         }
     }
 
     var shortTitle: String {
         switch self {
-        case .snoring: return "Snore"
-        case .talking: return "Talk"
-        case .coughing: return "Cough"
-        case .breathing: return "Breath"
-        case .other: return "Noise"
+        case .snoring: return String(localized: "Snore", comment: "Short label under an icon")
+        case .talking: return String(localized: "Talk", comment: "Short label under an icon")
+        case .coughing: return String(localized: "Cough", comment: "Short label under an icon")
+        case .breathing: return String(localized: "Breath", comment: "Short label under an icon")
+        case .other: return String(localized: "Noise", comment: "Short label under an icon")
         }
     }
 
