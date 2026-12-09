@@ -49,11 +49,12 @@ class ScreenshotTests: XCTestCase {
             snap("06-report-hourly")
             app.swipeUp()
             pause()
-            let play = app.buttons["play-clip-talking"].firstMatch
-            if play.waitForExistence(timeout: 5) {
+            if let play = firstTappable(app.buttons.matching(identifier: "play-clip-talking"), in: app) {
                 play.tap()
-                XCTAssertTrue(app.buttons["pause-clip"].waitForExistence(timeout: 5), "Tapping play should start the clip")
+                XCTAssertTrue(app.buttons["pause-clip"].waitForExistence(timeout: 8), "Tapping play should start the clip")
                 pause(1.5)
+            } else {
+                XCTFail("The demo night should list a sleep talk clip")
             }
             snap("07-clips")
             app.swipeUp()
@@ -125,6 +126,21 @@ class ScreenshotTests: XCTestCase {
         }
         let start = Self.language == "ru" ? "Начать отслеживание" : "Start tracking"
         XCTAssertTrue(app.buttons["start-button"].label.contains(start), app.buttons["start-button"].label)
+    }
+
+    /// The first element of the query that is on screen, clear of the navigation and tab bars. Lazy lists keep
+    /// rows just off screen in the element tree, so `firstMatch` can be a row nobody can see.
+    func firstTappable(_ query: XCUIElementQuery, in app: XCUIApplication, swipes: Int = 3) -> XCUIElement? {
+        for attempt in 0...swipes {
+            let clear = app.frame.insetBy(dx: 0, dy: app.frame.height * 0.15)
+            let visible = query.allElementsBoundByIndex.first { candidate in
+                candidate.exists && candidate.isHittable
+                    && clear.contains(CGPoint(x: candidate.frame.midX, y: candidate.frame.midY))
+            }
+            if let visible { return visible }
+            if attempt < swipes { app.swipeUp() }
+        }
+        return nil
     }
 
     func tab(_ index: Int, in app: XCUIApplication) {

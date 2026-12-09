@@ -90,11 +90,21 @@ jobs:
           TOKEN: ${{ github.token }}
         run: |
           ls screenshots/*.png > /dev/null 2>&1 || { echo "No screenshots to publish"; exit 0; }
-          cd screenshots
-          rm -f manifest.json
-          for image in *.png; do sips -Z 1000 "$image" > /dev/null; done
+          mkdir publish
+          cp screenshots/*.png publish/
+          if [ -d screenshots/diagnostics ]; then
+            # What XCTest kept from failing tests: element trees and real screen images, not the tiny event images.
+            cp -R screenshots/diagnostics publish/
+            find publish/diagnostics -type f ! -name '*.txt' ! \( -name '*.png' -size +20k \) -delete
+          fi
+          cd publish
+          for image in *.png; do sips -Z 1000 "$image" > /dev/null || echo "Could not resize $image"; done
           printf '# Sonniher screenshots\n\nTaken by CI from commit %s with demo data.\n' "${GITHUB_SHA::7}" > README.md
           for image in *.png; do printf '\n![%s](%s)\n' "${image%.png}" "$image" >> README.md; done
+          if [ -d diagnostics ]; then
+            printf '\n## From failing tests\n\n' >> README.md
+            find diagnostics -type f | sort | sed 's/.*/- [&](&)/' >> README.md
+          fi
           git init -q
           git checkout -q -b ci-screenshots
           git add -A

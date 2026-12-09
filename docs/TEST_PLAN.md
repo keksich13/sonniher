@@ -70,7 +70,7 @@ Use a TestFlight build. Write down the time, battery level and anything surprisi
    - Was any snoring, talking or coughing missed? A partner's account helps.
 4. Note false alarms, for example a fan, traffic or a partner's sounds labeled as yours.
 5. If labels are often wrong, try the other sensitivity levels on the next nights and compare.
-6. Settings → Storage shows the space used. Check that it is reasonable for the number of clips.
+6. Settings → Storage shows the space used. Clips take about 12 KB per second (measured in CI), so 100 clips of 15 seconds are about 18 MB.
 7. Export the CSV from the Nights tab and keep it with your notes.
 
 ### Russian

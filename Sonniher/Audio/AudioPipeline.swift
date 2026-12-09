@@ -250,7 +250,8 @@ final class AudioPipeline: NSObject {
         let level = buffer.rmsLevel()
         handle(detector.ingestLevel(time: end, level: level, duration: duration))
         let aboveFloor = detector.noiseFloor.levelAboveFloor(level)
-        if let bin = timeline.ingest(time: end, aboveFloor: aboveFloor) { emit(bin) }
+        // The buffer's middle decides its minute, so a buffer ending exactly on a minute boundary stays in its minute.
+        if let bin = timeline.ingest(time: start + duration / 2, aboveFloor: aboveFloor) { emit(bin) }
 
         analyzer?.analyze(buffer, atAudioFramePosition: framePosition)
         framePosition += AVAudioFramePosition(frames)

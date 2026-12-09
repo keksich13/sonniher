@@ -89,22 +89,39 @@ final class FlowTests: XCTestCase {
         app.buttons["tile-talking"].tap()
         XCTAssertEqual(soundCount(in: app, header: "All sounds"), total)
 
-        // Favorite the first sound, then show favorites only.
+        // Favorites only. The demo night starts with one favorite sound.
+        chooseFilter("Favorites only", in: app)
+        let favorites = soundCount(in: app, header: "All sounds")
+        XCTAssertGreaterThan(favorites, 0, "The demo night has a favorite sound")
+        XCTAssertLessThan(favorites, total, "Favorites only should hide the other sounds")
+        chooseFilter("Favorites only", in: app)
+        XCTAssertEqual(soundCount(in: app, header: "All sounds"), total)
+
+        // Starring a sound adds it to the favorites; unstarring removes it.
         firstActionsMenu(in: app).tap()
-        app.buttons["Add to favorites"].tap()
-        XCTAssertTrue(app.images["Favorite"].firstMatch.waitForExistence(timeout: 5))
-        app.buttons["Filter sounds"].tap()
-        tapMenuItem("Favorites only", in: app)
-        XCTAssertEqual(soundCount(in: app, header: "All sounds"), 1)
-        app.buttons["Filter sounds"].tap()
-        tapMenuItem("Favorites only", in: app)
+        guard let star = menuItem(["Add to favorites", "Remove from favorites"], in: app) else {
+            return failWithHierarchy("The sound's menu should offer favorites", app)
+        }
+        let expected = star.label == "Add to favorites" ? favorites + 1 : favorites - 1
+        star.tap()
+        waitForMenuToClose(star)
+        chooseFilter("Favorites only", in: app)
+        XCTAssertEqual(soundCount(in: app, header: "All sounds"), expected)
+        chooseFilter("Favorites only", in: app)
         XCTAssertEqual(soundCount(in: app, header: "All sounds"), total)
 
         // Relabel a sound: it keeps its place and shows that it was changed.
         for target in ["Breathing", "Snoring"] {
             firstActionsMenu(in: app).tap()
-            app.buttons["Change label"].tap()
-            app.buttons[target].firstMatch.tap()
+            guard let change = menuItem(["Change label"], in: app) else {
+                return failWithHierarchy("The sound's menu should offer Change label", app)
+            }
+            change.tap()
+            guard let label = menuItem([target], in: app) else {
+                return failWithHierarchy("Change label should list \(target)", app)
+            }
+            label.tap()
+            waitForMenuToClose(label)
             if app.images["Relabeled"].firstMatch.waitForExistence(timeout: 3) { break }
         }
         XCTAssertTrue(app.images["Relabeled"].firstMatch.exists, "A relabeled sound should be marked")
@@ -112,9 +129,15 @@ final class FlowTests: XCTestCase {
 
         // Delete a sound after confirming.
         firstActionsMenu(in: app).tap()
-        app.buttons["Delete"].firstMatch.tap()
+        guard let delete = menuItem(["Delete"], in: app) else {
+            return failWithHierarchy("The sound's menu should offer Delete", app)
+        }
+        delete.tap()
         XCTAssertTrue(app.staticTexts["Delete this sound?"].waitForExistence(timeout: 5))
-        app.buttons["Delete"].firstMatch.tap()
+        guard let confirm = menuItem(["Delete"], in: app) else {
+            return failWithHierarchy("Deleting should ask to confirm", app)
+        }
+        confirm.tap()
         XCTAssertEqual(soundCount(in: app, header: "All sounds"), total - 1)
     }
 
@@ -287,16 +310,74 @@ final class FlowTests: XCTestCase {
         return buttons.firstMatch
     }
 
-    private func tapMenuItem(_ title: String, in app: XCUIApplication) {
-        let button = app.buttons[title].firstMatch
-        let toggle = app.switches[title].firstMatch
-        let item = waitForAny([button, toggle], timeout: 5) ?? button
+    /// Opens the filter menu above the list of sounds and picks an item in it.
+    private func chooseFilter(_ title: String, in app: XCUIApplication) {
+        let filter = app.buttons["Filter sounds"]
+        scrollTo(filter, in: app, above: true)
+        // A long menu opens downwards and scrolls; near the top of the screen all of it shows.
+        bringNearTop(filter, in: app)
+        filter.tap()
+        var item = menuItem([title], in: app, timeout: 4)
+        if item == nil {
+            // The first tap can land while another menu is still closing.
+            filter.tap()
+            item = menuItem([title], in: app)
+        }
+        guard let item else { return failWithHierarchy("The filter menu should list \(title)", app) }
         item.tap()
-        Thread.sleep(forTimeInterval: 0.6)
-        if button.exists && button.isHittable {
+        Thread.sleep(forTimeInterval: 0.8)
+        if item.exists && item.isHittable {
             // Some menus stay open after a toggle; tap outside to close.
             app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: 0.08)).tap()
         }
+        waitForMenuToClose(item)
+    }
+
+    /// The first of the titles that shows up in an open menu or dialog. Menus show items as buttons, switches
+    /// or cells; plain text is only tried at the end, because rows on screen can carry the same words.
+    private func menuItem(_ titles: [String], in app: XCUIApplication, timeout: TimeInterval = 5) -> XCUIElement? {
+        func find(_ types: [XCUIElement.ElementType]) -> XCUIElement? {
+            for title in titles {
+                let matches = app.descendants(matching: .any)
+                    .matching(NSPredicate(format: "identifier == %@ OR label == %@", title, title))
+                for type in types {
+                    let element = matches.matching(type, identifier: nil).firstMatch
+                    if element.exists && element.isHittable { return element }
+                }
+            }
+            return nil
+        }
+        let deadline = Date().addingTimeInterval(timeout)
+        repeat {
+            if let item = find([.button, .switch, .cell, .menuItem]) { return item }
+            Thread.sleep(forTimeInterval: 0.25)
+        } while Date() < deadline
+        return find([.staticText, .other])
+    }
+
+    private func waitForMenuToClose(_ item: XCUIElement) {
+        let closed = XCTNSPredicateExpectation(predicate: NSPredicate(format: "exists == false OR hittable == false"), object: item)
+        _ = XCTWaiter().wait(for: [closed], timeout: 5)
+        Thread.sleep(forTimeInterval: 0.5)
+    }
+
+    /// Drags the screen so the element sits in the top quarter.
+    private func bringNearTop(_ element: XCUIElement, in app: XCUIApplication) {
+        guard element.exists else { return }
+        let distance = element.frame.midY - app.frame.height * 0.22
+        guard abs(distance) > 40 else { return }
+        let start = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: distance > 0 ? 0.8 : 0.3))
+        start.press(forDuration: 0.05, thenDragTo: start.withOffset(CGVector(dx: 0, dy: -distance)),
+                    withVelocity: .slow, thenHoldForDuration: 0.3)
+    }
+
+    /// Fails the test with the screen's element tree attached, to see what was there instead.
+    private func failWithHierarchy(_ message: String, _ app: XCUIApplication, file: StaticString = #filePath, line: UInt = #line) {
+        let attachment = XCTAttachment(string: app.debugDescription)
+        attachment.name = "hierarchy"
+        attachment.lifetime = .keepAlways
+        add(attachment)
+        XCTFail(message, file: file, line: line)
     }
 
     /// Swipes the screen until the element is on it. Lazy lists unload what's off screen, so an element
