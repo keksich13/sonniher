@@ -38,9 +38,10 @@ final class ScreenshotTests: XCTestCase {
             snap("06-report-hourly")
             app.swipeUp()
             pause()
-            let play = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Play ' AND NOT (label BEGINSWITH 'Play all')")).firstMatch
+            let play = app.buttons.matching(NSPredicate(format: "label BEGINSWITH 'Play Sleep talk'")).firstMatch
             if play.waitForExistence(timeout: 5) {
                 play.tap()
+                XCTAssertTrue(app.buttons["Pause"].waitForExistence(timeout: 5), "Tapping play should start the clip")
                 pause(1.5)
             }
             snap("07-clips")

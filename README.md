@@ -15,6 +15,14 @@ Everything runs on the phone with Apple's on-device sound analysis. Nothing is u
 - **Factors and remedies**: tag a night (alcohol, stuffy nose, nasal strip, mouthguard...) and see how each one changes your Snore Score.
 - **Settings**: sensitivity, start delay, auto-stop, keep screen on, auto-delete old clips, CSV export.
 
+## Screenshots
+
+CI takes fresh screenshots with demo data on every push to `main` and publishes them on the [`ci-screenshots` branch](https://github.com/keksich13/sonniher/tree/ci-screenshots).
+
+| Tonight | Morning report | Clips | Trends | Listening |
+|---|---|---|---|---|
+| ![Tonight](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/01-tonight.png) | ![Report](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/04-report.png) | ![Clips](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/07-clips.png) | ![Trends](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/10-trends-factors.png) | ![Listening](https://raw.githubusercontent.com/keksich13/sonniher/ci-screenshots/12-recording.png) |
+
 See [ROADMAP.md](ROADMAP.md) for what's done and what's next, and [docs/RESEARCH.md](docs/RESEARCH.md) for the market research behind it.
 
 ## Project layout

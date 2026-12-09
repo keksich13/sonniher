@@ -103,7 +103,7 @@ struct EventRow: View {
                                 .accessibilityLabel("Relabeled")
                         }
                     }
-                    Text("\(Format.clock(event.start)) · \(Format.shortDuration(event.duration)) · \(event.detailName)")
+                    Text(subtitle)
                         .font(.caption)
                         .foregroundStyle(.secondary)
                         .lineLimit(1)
@@ -148,6 +148,15 @@ struct EventRow: View {
         } message: {
             Text("The clip and its entry are removed from this night.")
         }
+    }
+
+    /// "1:16 AM · 8 s · Speech". The detected sound is left out when it just repeats the label.
+    private var subtitle: String {
+        var parts = [Format.clock(event.start), Format.shortDuration(event.duration)]
+        if event.detailName.caseInsensitiveCompare(event.category.title) != .orderedSame {
+            parts.append(event.detailName)
+        }
+        return parts.joined(separator: " · ")
     }
 
     private func actionsMenu(url: URL?) -> some View {

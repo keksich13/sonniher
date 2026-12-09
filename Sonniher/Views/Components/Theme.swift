@@ -37,12 +37,11 @@ enum Format {
         return "\(total)s"
     }
 
-    /// "12 s", "1 min 5 s"
+    /// "12 s", "4 min"
     static func shortDuration(_ interval: TimeInterval) -> String {
         let total = max(0, Int(interval.rounded()))
         if total < 60 { return "\(total) s" }
-        let seconds = total % 60
-        return seconds == 0 ? "\(total / 60) min" : "\(total / 60) min \(seconds) s"
+        return "\(Int((Double(total) / 60).rounded())) min"
     }
 
     /// "18 min", "<1 min"
