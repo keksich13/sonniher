@@ -72,18 +72,20 @@ struct NightDetailView: View {
         }
     }
 
+    /// "7h 58m in bed · detection after 15 min" as one piece of text, so longer languages wrap it like a sentence.
+    private func subtitle(_ night: SleepSession) -> String {
+        let inBed = String(localized: "\(Format.duration(night.duration)) in bed")
+        guard night.startDelayMinutes > 0 else { return inBed }
+        return inBed + " " + String(localized: "· detection after \(night.startDelayMinutes) min")
+    }
+
     private func header(_ night: SleepSession) -> some View {
         VStack(alignment: .leading, spacing: 4) {
             Text(Format.timeRange(night))
                 .font(.title3.weight(.semibold))
-            HStack(spacing: 8) {
-                Text("\(Format.duration(night.duration)) in bed")
-                if night.startDelayMinutes > 0 {
-                    Text("· detection after \(night.startDelayMinutes) min")
-                }
-            }
-            .font(.subheadline)
-            .foregroundStyle(.secondary)
+            Text(verbatim: subtitle(night))
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
             if night.isActive {
                 Label("Still recording", systemImage: "record.circle")
                     .font(.footnote)
