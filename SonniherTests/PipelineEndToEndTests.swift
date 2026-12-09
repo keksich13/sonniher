@@ -37,6 +37,9 @@ final class PipelineEndToEndTests: XCTestCase {
         XCTAssertLessThanOrEqual(event.clipDuration, 30.2)
         let player = try AVAudioPlayer(contentsOf: url)
         XCTAssertEqual(player.duration, event.clipDuration, accuracy: 0.5)
+        let bytes = try FileManager.default.attributesOfItem(atPath: url.path)[.size] as? Int ?? 0
+        print(String(format: "Clip size: %.1f s, %d bytes, %.1f KB per second", event.clipDuration, bytes,
+                     Double(bytes) / 1024 / event.clipDuration))
         let file = try AVAudioFile(forReading: url)
         XCTAssertEqual(file.fileFormat.sampleRate, TestAudio.sampleRate)
         XCTAssertGreaterThan(file.length, AVAudioFramePosition(TestAudio.seconds(speech) * TestAudio.sampleRate))
@@ -210,21 +213,32 @@ final class PipelineEndToEndTests: XCTestCase {
         let utterance = AVSpeechUtterance(string: "I told you the train leaves at seven. No, not that one. Wait for me by the window, I will bring the map.")
         utterance.voice = AVSpeechSynthesisVoice(language: "en-US")
         let collector = BufferCollector()
-        let finished = XCTestExpectation(description: "speech synthesized")
-        finished.assertForOverFulfill = false
         synthesizer.write(utterance) { buffer in
             guard let pcm = buffer as? AVAudioPCMBuffer else { return }
             if pcm.frameLength == 0 {
-                finished.fulfill()
+                collector.finish()
             } else {
                 collector.append(pcm)
             }
         }
-        let result = await XCTWaiter().fulfillment(of: [finished], timeout: 60)
+        // The simulator doesn't always send the empty buffer that marks the end, so also stop once audio stops coming.
+        var lastCount = -1
+        var unchangedSince = Date()
+        let deadline = Date().addingTimeInterval(30)
+        while !collector.isFinished, Date() < deadline {
+            let count = collector.buffers.count
+            if count != lastCount {
+                lastCount = count
+                unchangedSince = Date()
+            } else if count > 0, Date().timeIntervalSince(unchangedSince) > 2 {
+                break
+            }
+            try await Task.sleep(nanoseconds: 100_000_000)
+        }
         withExtendedLifetime(synthesizer) {}
         let buffers = collector.buffers
         guard !buffers.isEmpty else {
-            throw XCTSkip("The speech synthesizer produced no audio on this machine (waiter result \(result.rawValue)).")
+            throw XCTSkip("The speech synthesizer produced no audio on this machine.")
         }
         let converted = try TestAudio.convert(buffers)
         guard TestAudio.peakBufferLevel(converted) > -40 else {
@@ -263,6 +277,19 @@ private final class PipelineOutput: AudioPipelineDelegate {
 private final class BufferCollector: @unchecked Sendable {
     private let lock = NSLock()
     private var collected: [AVAudioPCMBuffer] = []
+    private var finished = false
+
+    func finish() {
+        lock.lock()
+        finished = true
+        lock.unlock()
+    }
+
+    var isFinished: Bool {
+        lock.lock()
+        defer { lock.unlock() }
+        return finished
+    }
 
     func append(_ buffer: AVAudioPCMBuffer) {
         guard let copy = AVAudioPCMBuffer(pcmFormat: buffer.format, frameCapacity: buffer.frameLength) else { return }

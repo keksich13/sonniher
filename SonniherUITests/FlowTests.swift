@@ -78,14 +78,14 @@ final class FlowTests: XCTestCase {
         XCTAssertGreaterThan(total, 2)
 
         // Filtering by a tile shows only that sound.
-        scrollTo(app.buttons["tile-talking"], in: app)
+        scrollTo(app.buttons["tile-talking"], in: app, above: true)
         let talkTile = app.buttons["tile-talking"]
         let talking = Int(talkTile.label.components(separatedBy: ": ").last?.components(separatedBy: ",").first ?? "") ?? -1
         talkTile.tap()
         XCTAssertEqual(soundCount(in: app, header: "Sleep talk"), talking)
         let otherPlayButtons = app.buttons.matching(NSPredicate(format: "identifier BEGINSWITH 'play-clip-' AND identifier != 'play-clip-talking'"))
         XCTAssertEqual(otherPlayButtons.count, 0, "Only sleep talk should be listed")
-        scrollTo(app.buttons["tile-talking"], in: app)
+        scrollTo(app.buttons["tile-talking"], in: app, above: true)
         app.buttons["tile-talking"].tap()
         XCTAssertEqual(soundCount(in: app, header: "All sounds"), total)
 
@@ -299,11 +299,13 @@ final class FlowTests: XCTestCase {
         }
     }
 
-    /// Swipes the screen up or down until the element is on it.
-    private func scrollTo(_ element: XCUIElement, in app: XCUIApplication) {
+    /// Swipes the screen until the element is on it. Lazy lists unload what's off screen, so an element
+    /// that doesn't exist yet is looked for further down, unless `above` says it's above.
+    private func scrollTo(_ element: XCUIElement, in app: XCUIApplication, above: Bool = false) {
         for _ in 0..<12 {
             if element.exists && element.isHittable { return }
-            if element.exists && element.frame.midY < app.frame.midY {
+            let isAbove = element.exists ? element.frame.midY < app.frame.midY : above
+            if isAbove {
                 app.swipeDown()
             } else {
                 app.swipeUp()

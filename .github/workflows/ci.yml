@@ -37,7 +37,7 @@ jobs:
             -destination "id=$UDID" \
             -derivedDataPath build/DerivedData \
             CODE_SIGNING_ALLOWED=NO > xcodebuild.log 2>&1 || status=$?
-          grep -E "error:|warning: |Test Case .*(passed|failed|skipped)|Test skipped|Executed|Synthesized|was labeled|Mapped classes|\*\* (BUILD|TEST)" xcodebuild.log | grep -v "appintentsmetadataprocessor" | head -400 || true
+          grep -E "error:|warning: |Test Case .*(passed|failed|skipped)|Test skipped|Executed|Synthesized|was labeled|Mapped classes|Clip size|\*\* (BUILD|TEST)" xcodebuild.log | grep -v "appintentsmetadataprocessor" | head -400 || true
           exit $status
 
       - name: Check translations
@@ -85,10 +85,11 @@ jobs:
           exit $status
 
       - name: Publish screenshots to the ci-screenshots branch
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        if: always() && github.event_name == 'push' && github.ref == 'refs/heads/main'
         env:
           TOKEN: ${{ github.token }}
         run: |
+          ls screenshots/*.png > /dev/null 2>&1 || { echo "No screenshots to publish"; exit 0; }
           cd screenshots
           rm -f manifest.json
           for image in *.png; do sips -Z 1000 "$image" > /dev/null; done
