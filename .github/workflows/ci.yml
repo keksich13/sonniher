@@ -49,6 +49,8 @@ jobs:
   screenshots:
     runs-on: macos-26
     timeout-minutes: 45
+    permissions:
+      contents: write
     steps:
       - uses: actions/checkout@v4
 
@@ -74,6 +76,23 @@ jobs:
           python3 ci/rename-attachments.py screenshots || true
           ls -la screenshots
           exit $status
+
+      - name: Publish screenshots to the ci-screenshots branch
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          TOKEN: ${{ github.token }}
+        run: |
+          cd screenshots
+          rm -f manifest.json
+          for image in *.png; do sips -Z 1000 "$image" > /dev/null; done
+          printf '# Sonniher screenshots\n\nTaken by CI from commit %s with demo data.\n' "${GITHUB_SHA::7}" > README.md
+          for image in *.png; do printf '\n![%s](%s)\n' "${image%.png}" "$image" >> README.md; done
+          git init -q
+          git checkout -q -b ci-screenshots
+          git add -A
+          git -c user.name="github-actions[bot]" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -q -m "Screenshots for ${GITHUB_SHA::7}"
+          git push -q -f "https://x-access-token:${TOKEN}@github.com/${GITHUB_REPOSITORY}.git" ci-screenshots
 
       - name: Upload screenshots
         if: always()
