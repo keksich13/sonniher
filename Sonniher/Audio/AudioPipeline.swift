@@ -184,16 +184,16 @@ final class AudioPipeline: NSObject {
 
     /// Short windows react quickly to a single cough or word; the built-in classifier allows a range of sizes.
     private static func configureWindow(of request: SNClassifySoundRequest, preferredSeconds: Double) {
-        let constraint = request.windowDurationConstraint
-        switch constraint.type {
-        case .enumerated:
-            let options = constraint.enumeratedDurations.map(\.timeValue)
-            if let best = options.min(by: { abs($0.seconds - preferredSeconds) < abs($1.seconds - preferredSeconds) }) {
-                request.windowDuration = best
+        switch request.windowDurationConstraint {
+        case .enumeratedDurations(let options):
+            let best = options.min { first, second in
+                abs(first.seconds - preferredSeconds) < abs(second.seconds - preferredSeconds)
             }
-        case .range:
-            let range = constraint.durationRange
-            let seconds = min(max(preferredSeconds, range.start.seconds), range.end.seconds)
+            if let best { request.windowDuration = best }
+        case .durationRange(let range):
+            let lower = range.start.seconds
+            let upper = range.end.seconds
+            let seconds = min(max(preferredSeconds, lower), upper)
             request.windowDuration = CMTime(seconds: seconds, preferredTimescale: 48_000)
         @unknown default:
             break
