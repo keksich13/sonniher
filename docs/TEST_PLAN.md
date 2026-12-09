@@ -15,6 +15,8 @@ Two GitHub Actions jobs run on a macOS runner with the iOS simulator (`.github/w
   - Nothing is detected during the start delay.
   - Auto-stop is reported.
   - Low sensitivity ignores quiet talking that high sensitivity hears.
+  - After a pause, such as a phone call, listening resumes on the same clock, so later sounds keep their real times.
+  - Ten minutes of audio with talking every two minutes gives five Sleep talk events at the right times and ten timeline minutes. The simulator processes it about 50 times faster than real time.
 - **Storage** (`SessionStoreTests`): nights saved and loaded from disk, unfinished nights closed after a crash, damaged files skipped, relabel, favorites, deleting a sound removes its clip, auto-delete keeps favorites, delete all keeps the night being recorded.
 - **Formatting and Russian** (`FormatTests`, `LocalizationTests`):
   - Durations in English and Russian.
@@ -38,7 +40,7 @@ Two GitHub Actions jobs run on a macOS runner with the iOS simulator (`.github/w
   - Delete everything.
 - **Screenshots** (`ScreenshotTests`, `RussianScreenshotTests`): every main screen in English and in Russian, published to the [`ci-screenshots` branch](https://github.com/keksich13/sonniher/tree/ci-screenshots).
 
-The simulator in CI has no real microphone. The start and stop flow test is skipped when the simulator reports no microphone input; the test log says so.
+The CI simulator has a working audio input, so the start and stop flow really listens for a few seconds; if a simulator ever reports no microphone, that test is skipped and the log says so. What the simulator cannot show is how detection does with real night sounds, a locked phone for hours, interruptions and battery use. The checklist below covers that.
 
 ## What only a real iPhone night can check
 
